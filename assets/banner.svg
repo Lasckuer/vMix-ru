@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-label="vMix RU — Сравнение официального перевода и vMix RU для vMix 28">
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="50%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#090c11"/>
+    </linearGradient>
+    <linearGradient id="borderAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="topGlowRed" cx="18%" cy="15%" r="42%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomGlowGreen" cx="82%" cy="85%" r="44%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clipCanvas">
+      <rect x="12" y="12" width="1256" height="416" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <rect x="12" y="12" width="1256" height="416" rx="24" fill="url(#canvasBg)"/>
+
+  <g clip-path="url(#clipCanvas)">
+    <rect x="12" y="12" width="1256" height="416" fill="url(#topGlowRed)"/>
+    <rect x="12" y="12" width="1256" height="416" fill="url(#bottomGlowGreen)"/>
+
+    <!-- Studio header bar -->
+    <rect x="12" y="12" width="1256" height="58" fill="#0d111a" fill-opacity="0.88"/>
+    <line x1="12" y1="70" x2="1268" y2="70" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <!-- Tally ON AIR badge -->
+    <circle cx="48" cy="41" r="7" fill="#ef4444"/>
+    <text x="66" y="46" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc" letter-spacing="0.8">vMix RU · vMix 28</text>
+    <text x="224" y="46" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" fill="#94a3b8">Точная эфирная локализация без машинных перлов</text>
+
+    <!-- Right status pills -->
+    <rect x="854" y="27" width="128" height="28" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="918" y="45" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">1 254 строки</text>
+
+    <rect x="994" y="27" width="122" height="28" rx="8" fill="#052e16" stroke="#10b981" stroke-opacity="0.6"/>
+    <text x="1055" y="45" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" fill="#6ee7b7" text-anchor="middle">SHA-256 + бэкап</text>
+
+    <rect x="1128" y="27" width="116" height="28" rx="8" fill="#3f1018" stroke="#ef4444" stroke-opacity="0.65"/>
+    <text x="1186" y="45" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" fill="#fca5a5" text-anchor="middle">0 зависимостей</text>
+
+    <!-- Left Card: Official broken translation -->
+    <rect x="44" y="96" width="576" height="304" rx="16" fill="#130f14" stroke="#ef4444" stroke-opacity="0.38" stroke-width="1.5"/>
+    <rect x="44" y="96" width="576" height="44" rx="16" fill="#2a1216"/>
+    <rect x="44" y="124" width="576" height="16" fill="#2a1216"/>
+    <circle cx="70" cy="118" r="6" fill="#ef4444"/>
+    <text x="86" y="123" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" fill="#fca5a5">Официальный ru.txt (машинный перевод)</text>
+
+    <!-- Rows Left -->
+    <g font-family="Consolas, Segoe UI, monospace" font-size="14">
+      <text x="68" y="172" fill="#64748b">Bus Mixer</text>
+      <text x="276" y="172" fill="#f87171">Автобусный миксер</text>
+
+      <text x="68" y="206" fill="#64748b">T-Bar</text>
+      <text x="276" y="206" fill="#f87171">Тавровая сталь</text>
+
+      <text x="68" y="240" fill="#64748b">Activators</text>
+      <text x="276" y="240" fill="#f87171">Возбудители</text>
+
+      <text x="68" y="274" fill="#64748b">Luma Key</text>
+      <text x="276" y="274" fill="#f87171">Укус ключевых</text>
+
+      <text x="68" y="308" fill="#64748b">Cut / Fade / Wipe</text>
+      <text x="276" y="308" fill="#f87171">Вырезать / Выцветать / Вытирать</text>
+
+      <text x="68" y="342" fill="#64748b">Close / Gain / Sat</text>
+      <text x="276" y="342" fill="#f87171">Близко / Прибыль / Сидел</text>
+
+      <text x="68" y="376" fill="#64748b">Stream / SRT · Zoom</text>
+      <text x="276" y="376" fill="#f87171">Стрим / СТО · Увеличить</text>
+    </g>
+
+    <!-- Center arrow -->
+    <circle cx="640" cy="248" r="22" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <path d="M632 248 H648 M642 241 L649 248 L642 255" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Right Card: vMix RU -->
+    <rect x="660" y="96" width="576" height="304" rx="16" fill="#0d1715" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="660" y="96" width="576" height="44" rx="16" fill="#0d2922"/>
+    <rect x="660" y="124" width="576" height="16" fill="#0d2922"/>
+    <circle cx="686" cy="118" r="6" fill="#10b981"/>
+    <text x="702" y="123" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" fill="#6ee7b7">vMix RU (вычитанный эфирный перевод)</text>
+
+    <!-- Rows Right -->
+    <g font-family="Consolas, Segoe UI, monospace" font-size="14">
+      <text x="684" y="172" fill="#64748b">Bus Mixer</text>
+      <text x="892" y="172" fill="#34d399" font-weight="700">Микшер шин</text>
+
+      <text x="684" y="206" fill="#64748b">T-Bar</text>
+      <text x="892" y="206" fill="#34d399" font-weight="700">T-Bar</text>
+
+      <text x="684" y="240" fill="#64748b">Activators</text>
+      <text x="892" y="240" fill="#34d399" font-weight="700">Активаторы</text>
+
+      <text x="684" y="274" fill="#64748b">Luma Key</text>
+      <text x="892" y="274" fill="#34d399" font-weight="700">Люмакей (Luma Key)</text>
+
+      <text x="684" y="308" fill="#64748b">Cut / Fade / Wipe</text>
+      <text x="892" y="308" fill="#34d399" font-weight="700">Склейка / Наплыв / Шторка</text>
+
+      <text x="684" y="342" fill="#64748b">Close / Gain / Sat</text>
+      <text x="892" y="342" fill="#34d399" font-weight="700">Закрыть / Усиление / Насыщ.</text>
+
+      <text x="684" y="376" fill="#64748b">Stream / SRT · Zoom</text>
+      <text x="892" y="376" fill="#34d399" font-weight="700">Стрим / SRT · Zoom</text>
+    </g>
+  </g>
+
+  <rect x="12" y="12" width="1256" height="416" rx="24" fill="none" stroke="url(#borderAccent)" stroke-width="2.5"/>
+</svg>

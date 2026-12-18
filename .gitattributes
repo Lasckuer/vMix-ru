@@ -1,0 +1,10 @@
+# Preserve exact Windows CRLF required by vMix and batch/PowerShell installers
+languages/*.txt text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Standard LF for scripts, docs, and workflows
+*.mjs text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.svg text eol=lf

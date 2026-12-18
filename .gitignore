@@ -1,0 +1,13 @@
+# Proprietary vMix spellcheck dictionaries & original backups (never commit)
+*.dct
+*.bak
+ru.original.txt
+/ru.txt
+
+# Local temporary & OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+release_notes.md
+SHA256SUMS.txt

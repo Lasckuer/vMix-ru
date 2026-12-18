@@ -1,0 +1,1254 @@
+﻿frmAudioEngine.frmAudioEngine	Audio Engine	Аудиодвижок (Audio Engine)
+frmAudioEngine.lblBitRate	Bit Rate:	Битрейт:
+frmAudioEngine.lblSampleRate	Sample Rate:	Частота дискретизации:
+frmAudioEngine.lblLastError	Last Error:	Последняя ошибка:
+frmAudioEngine.lblMixingErrors	Mixing Errors:	Ошибки микширования:
+frmAudioEngine.lblStatus	Status:	Статус:
+frmmain.cmdRestartM	Restart	Заново
+frmmain.cmdFTB	FTB	FTB
+frmmain.cmdQuickPlay	Quick Play	QuickPlay
+frmmain.cmdCut	Cut	Склейка
+frmmain.cmdFade	Fade	Наплыв
+frmmain.cmdEffect	Zoom	Зум
+frmmain.cmdFade2	Wipe	Шторка
+frmmain.cmdFade4	Slide	Сдвиг
+frmmain.cmdRestart	Restart	Заново
+frmmain.lblNotification	Notification	Уведомление
+frmmain.lblNotificationSource	Notification	Уведомление
+frmmain.cmdConfirmYes	YES	ДА
+frmmain.lblConfirm	Close input?	Закрыть вход?
+frmmain.cmdList	List	Список
+frmmain.cmdReplay	Instant Replay	Instant Replay
+frmmain.cmdAudioMixer	Audio Mixer	Аудиомикшер
+frmmain.cmdPlaylist	PlayList	Плейлист
+frmmain.cmdMultiCorderStartStop	MultiCorder	MultiCorder
+frmmain.cmdStreaming	Stream	Стрим
+frmmain.cmdDeckLinkRender	External	Внешний
+frmmain.cmdRecStartStop	Record	Запись
+frmmain.cmdAddInput	Add Input	Добавить вход
+frmmain.cmdOverlaySettings	Overlay	Оверлей
+frmmain.cmdSaveExisting	Save	Сохранить
+frmmain.lblPreset	Preset	Пресет
+frmmain.cmdOpen	Open	Открыть
+frmmain.cmdSave	Save As	Сохранить как
+frmmain.cmdClose	New	Новый
+frmmain.cmdLastPreset	Last	Последний
+frmmain.cmdScreen	Fullscreen	Полный экран
+frmmain.pctSRT	SRT	SRT
+frmmain.pctRec	REC	REC
+frmmain.pctExt	EXT	EXT
+frmmain.pctStream	STREAM 1	СТРИМ 1
+frmmain.pctSolo	SOLO	SOLO
+frmmain.cmdSettings	Settings	Настройки
+frmmain.cmdPause	Pause Inputs	Пауза входов
+frmmain.cmdAdvanced	Advanced	Расширенный
+frmAudioSettings.frmAudioSettings	Audio Settings	Настройки звука
+frmAudioSettings.cmdMatrixDelete	Delete	Удалить
+frmAudioSettings.cmdMatrixAdd	Add	Добавить
+frmAudioSettings.lblMatrixPreset	Preset	Пресет
+frmAudioSettings.mtxLabel	UiMatrixLabel1	UiMatrixLabel1
+frmAudioSettings.lblMasterR	Master R	Мастер R
+frmAudioSettings.mtxChannelMatrix	UiMatrix1	UiMatrix1
+frmAudioSettings.lblHR	Headphones R	Наушники R
+frmAudioSettings.lblMasterL	Master L	Мастер L
+frmAudioSettings.lblHL	Headphones L	Наушники L
+frmAudioSettings.lblMilliseconds	milliseconds	мс
+frmAudioSettings.lblDelay	Delay	Задержка
+frmAudioSettings.cmdReset	Reset	Сброс
+frmAudioSettings.cmdResetGain2	Reset	Сброс
+frmAudioSettings.lblGain2	Gain 2	Усиление 2
+frmAudioSettings.chkAGC	Automatic Gain Control	Авторегулировка усиления (AGC)
+frmAudioSettings.lblGain	Gain	Усиление (Gain)
+frmAudioSettings.cmdResetGain	Reset	Сброс
+frmAudioSettings.lblHardwareVolume	Device Volume	Громкость устройства
+frmAudioSettings.chkAudioPad	-20 dB Pad	Ослабление -20 дБ (Pad)
+frmAudioSettings.lblAudioChannel	Channel	Канал
+frmAudioSettings.lblAudioFormat	Format	Формат
+frmAudioSettings.lblName	Name	Название
+frmAudioSettings.cmdShowEditor	Show Editor	Открыть редактор
+frmAudioSettings.cmdResetEQ	Reset	Сброс
+frmAudioSettings.chkEnableEQ	Enable EQ	Включить EQ
+frmAudioSettings.chkEnableGate	Enable Noise Gate	Включить гейт (Noise Gate)
+frmAudioSettings.lblGateThreshold	Threshold	Порог
+frmAudioSettings.cmdGateReset	Reset	Сброс
+frmAudioSettings.lblDB	dBFS	dBFS
+frmAudioSettings.lblPost	Post	Post
+frmAudioSettings.UiMeterLabel1	UiMeterLabel1	UiMeterLabel1
+frmAudioSettings.lblRightPeak	-Inf	-Inf
+frmAudioSettings.lblLeftPeak	-Inf	-Inf
+frmAudioSettings.vRight	VuMeterVertical1	VuMeterVertical1
+frmAudioSettings.vLeft	VuMeterVertical1	VuMeterVertical1
+frmAudioSettings.lblPre	Pre	Pre
+frmAudioSettings.lblPreRightPeak	-Inf	-Inf
+frmAudioSettings.lblPreLeftPeak	-Inf	-Inf
+frmAudioSettings.vRightPre	VuMeterVertical1	VuMeterVertical1
+frmAudioSettings.vLeftPre	VuMeterVertical1	VuMeterVertical1
+frmAudioSettings.chkEnableCompressor	Enable Compressor	Включить компрессор
+frmAudioSettings.cmdResetCompressorRatio	Reset	Сброс
+frmAudioSettings.lblCompressor	Ratio	Соотношение (Ratio)
+frmAudioSettings.lblCompressorThreshold	Threshold	Порог
+frmAudioSettings.cmdResetThreshold	Reset	Сброс
+frmAudioSettings.chkPFMeter	Meters Pre-Fader	Индикаторы до фейдера
+frmAudioSettings.chkSoloPFL	Solo PFL	Соло PFL
+frmAudioSettings.chkVisible	Visible in Mixer	Отображать в микшере
+frmAudioSettings.cmdClose	Close	Закрыть
+frmAudioSettings.tMenu.General	General	Основные
+frmAudioSettings.tMenu.Plugins	Plugins	Плагины
+frmAudioSettings.tMenu.Compressor	Compressor	Компрессор
+frmAudioSettings.tMenu.Noise Gate	Noise Gate	Шумоподавление (Gate)
+frmAudioSettings.tMenu.Channel Mixer	Channel Mixer	Микшер каналов
+frmAudioSettings.tMenu.Channel Matrix	Channel Matrix	Матрица каналов
+frmAudioSettings.tMenu.Bus Mixer	Bus Mixer	Микшер шин
+frmAudioSettings.cmdResetDynamics	Reset	Сброс
+frmAudioSettings.lblDynAttack	Attack milliseconds	Атака (мс)
+frmAudioSettings.lblDynLowThreshold	Low Threshold	Нижний порог
+frmAudioSettings.lblDynLow	Low	Нижний
+frmAudioSettings.lblDynHigh	High	Верхний
+frmAudioSettings.chkEnableDynamics	Enable Dynamics	Включить динамику
+frmBlockedFilterList.frmBlockedFilterList	DirectShow Blocked Filter List	Заблокированные фильтры DirectShow
+frmBlockedFilterList.cmdCancel	Cancel	Отмена
+frmBlockedFilterList.lblInfo	Any filters checked in the list below will not be used by vMix.	Отмеченные в списке фильтры не будут использоваться vMix.
+frmColourSelect.frmColourSelect	Colour Select	Выбор цвета
+frmColourSelect.lblInfo	Click on a neutral colour from the image below. A neutral colour should reflect all light evenly (a grey sheet of cardboard, for example)	Нажмите на нейтральный цвет на изображении ниже. Нейтральный цвет должен равномерно отражать весь свет (например, серый лист картона).
+frmError.frmError	vMix Error	Ошибка vMix
+frmError.lblMessage	Error Message	Сообщение об ошибке
+frmError.cmdSendErrorReport	Send Error Report	Отправить отчёт об ошибке
+frmError.cmdClose	Close	Закрыть
+frmfull.frmfull	Fullscreen	Полноэкранный вывод
+frmInput.frmInput	Input Select	Выбор входа
+frmInput.chkRTMPInstanceURL	URL includes App Instance	URL содержит App Instance
+frmInput.chkInterlaced	Video is Interlaced	Чересстрочное видео (Interlaced)
+frmInput.chkImageSequence	Image Sequence	Секвенция изображений
+frmInput.chkAlpha	Video contains Alpha Channel	Видео содержит альфа-канал
+frmInput.lblRTMPMilliseconds	milliseconds	мс
+frmInput.lblRTMPBuffer	RTMP Buffer:	Буфер RTMP:
+frmInput.lblFlashResolution	Resolution:	Разрешение:
+frmInput.cmdClear	Clear	Очистить
+frmInput.cmdBrowse	Browse	Обзор…
+frmInput.tAudio	Aud	Ауд
+frmInput.tImage	Img	Изоб
+frmInput.tPhotos	Phot	Фото
+frmInput.tPowerpoint	PPT	PPT
+frmInput.tDVD	DVD	DVD
+frmInput.tCapture	Cap	Кам
+frmInput.chkCameraAudioEnabled	Audio Enabled	Звук включён
+frmInput.chkCaptureInterlaced	Interlaced	Чересстрочная
+frmInput.lblAudioInput	Audio Input:	Аудиовход:
+frmInput.lblVideoFormat	Video Format:	Формат видео:
+frmInput.lblAudioFormat	Audio Format:	Формат аудио:
+frmInput.lblAudioDevice	Audio Device:	Аудиоустройство:
+frmInput.chkVMR	Use VMR	Использовать VMR
+frmInput.lblCapture	Camera:	Камера:
+frmInput.lblSystem	Frame Rate:	Частота кадров:
+frmInput.lblInput	Input:	Вход:
+frmInput.lblResolution	Resolution:	Разрешение:
+frmInput.tNetwork	Desk	Экр
+frmInput.lblDesktopCaptureWindowType	Window Capture Method	Метод захвата окна
+frmInput.cmdLocalDesktopTab	Local Desktop Capture	Захват рабочего стола
+frmInput.cmdNDITab	NDI	NDI
+frmInput.chkFEIM	FEIM	FEIM
+frmInput.chkNDIBuffer	Increase Buffer Size	Увеличить размер буфера
+frmInput.chkNDIPSF	PsF	PsF
+frmInput.chkAudioOnly	Audio Only	Только аудио
+frmInput.lnkNDI	https://ndi.video	https://ndi.video
+frmInput.chkNDILowBandwidth	Low Bandwidth Mode	Режим низкой пропускной способности
+frmInput.tAudioInput	AuI	АудВ
+frmInput.lblAudioApplication	Application:	Приложение:
+frmInput.chkMuteHeadphones	Mute in Headphones	Отключить звук в наушниках
+frmInput.lblAudioChannels	Audio Channels:	Аудиоканалы:
+frmInput.lblAudioAudioFormat	Audio Format:	Формат аудио:
+frmInput.lblAudioAudioDevice	Audio Device:	Аудиоустройство:
+frmInput.tFlash	Fsh	Flash
+frmInput.tVideoDelay	Del	Зад
+frmInput.lblSaveCodec	Save Codec:	Кодек сохранения:
+frmInput.lblSource	Source:	Источник:
+frmInput.lblSeconds	Seconds:	Секунд:
+frmInput.lblVideoDelayResolution	Resolution:	Разрешение:
+frmInput.tTitle	Ttl	Титр
+frmInput.tColour	Col	Цвет
+frmInput.rTransparent	Transparent	Прозрачный
+frmInput.rColourBars	Colour Bars	Цветные полосы (Bars)
+frmInput.rColour	Colour	Цвет
+frmInput.tVideoList	Lst	Спис
+frmInput.chkListInterlaced	Selected video is interlaced	Выбранное видео с чересстрочной развёрткой
+frmInput.cmdClearVideoList	Clear	Очистить
+frmInput.cmdRemove	Remove	Удалить
+frmInput.cmdRandomise	Shuffle	Перемешать
+frmInput.cmdAdd	Add	Добавить
+frmInput.tVirtualSet	Virt	Вирт
+frmInput.tRTSP	Strm	Стрм
+frmInput.chkStreamIPv6	IPv6	IPv6
+frmInput.lblSRTAudioTrack	Audio Track	Аудиодорожка
+frmInput.lblSRTStreamID	Stream ID	Stream ID
+frmInput.lblSRTKeyLength	Key Length	Длина ключа
+frmInput.lblSRTDecoderDelay	Decoder Delay (ms)	Задержка декодера (мс)
+frmInput.chkSRTHWDecoder	Use Hardware Decoder	Аппаратный декодер
+frmInput.lblSRTPassPhrase	Passphrase	Ключевая фраза (Passphrase)
+frmInput.lblSRTLatencyMs	Latency (ms)	Задержка (мс)
+frmInput.chkStreamLowLatency	Low Latency Mode	Режим низкой задержки
+frmInput.lblStreamMilliseconds	milliseconds	мс
+frmInput.lblStreamBuffer	Buffer	Буфер
+frmInput.lblStreamType	Stream Type	Тип потока
+frmInput.lblStreamURL	URL	URL
+frmInput.lblStreamPort	Port	Порт
+frmInput.cmdClearStream	Clear	Очистить
+frmInput.lblWBCSS	CSS	CSS
+frmInput.chkGPUDisabled	Disable GPU Acceleration	Отключить аппаратное ускорение GPU
+frmInput.lblBrowserVersion	Browser Version	Версия браузера
+frmInput.cmdWBClear	Clear	Очистить
+frmInput.lblWBHeight	Height	Высота
+frmInput.lblWBWidth	Width	Ширина
+frmInput.lblWBURL	URL	URL
+frmInput.lnkVCDirect	More Information	Подробнее
+frmInput.chkVideoCallAdvanced	Show Advanced Options	Показать дополнительные параметры
+frmInput.chkVideoCallSTUN	Allow only direct peer to peer connections	Разрешить только прямые P2P-соединения
+frmInput.lnkVCLowLatency	More Information	Подробнее
+frmInput.chkVideoCallDebugLog	Enable Debug Logging	Включить журнал отладки
+frmInput.chkVideoCallLowLatency	Low Latency Mode	Режим низкой задержки
+frmInput.cmdVideoCallCopyLink	Copy Link	Копировать ссылку
+frmInput.lblVideoCallName	Name	Имя
+frmInput.lblReturnVideoSource	Video Source	Источник видео
+frmInput.cmdVideoCallCopy	Copy	Копировать
+frmInput.lblReturnAudio	Audio Source	Источник звука
+frmInput.cmdVideoCallConnect	Connect to Call	Подключиться к звонку
+frmInput.cmdVideoCallHost	Host a Call	Создать звонок (Хост)
+frmInput.cmdVideoCallGenerateKey	Reset Password	Сбросить пароль
+frmInput.lblReturnBandwidth	Video Bandwidth{newline}	Полоса видео{newline}
+frmInput.lblReturnVideo	Return Feed (To Guest)	Обратный канал (для гостя)
+frmInput.lblKey	Password	Пароль
+frmInput.lblZoomExistingMeeting	Click OK to add a Zoom input.	Нажмите «OK», чтобы добавить вход Zoom.
+frmInput.lblZoomSDKError	Zoom Plugin for vMix is not installed. Click here to download.	Плагин Zoom для vMix не установлен. Нажмите здесь для загрузки.
+frmInput.lblTelestratorWarning	Please enable Telestrator under Settings - Web Controller first	Сначала включите Telestrator в разделе «Настройки → Веб-контроллер».
+frmInput.lblTelestratorInfo	Click OK to add a Telestrator input.	Нажмите «OK», чтобы добавить вход Telestrator.
+frmInput.lblInputNumber	Number	Номер
+frmInput.cmdCancel	Cancel	Отмена
+frmInput.cmdStressTest	Stress Test	Стресс-тест
+frmInput.cmdSignalGenerator	Signal Generator	Генератор сигналов
+frmInput.tMenu.Video	Video	Видео
+frmInput.tMenu.DVD	DVD	DVD
+frmInput.tMenu.List	List	Список (List)
+frmInput.tMenu.Camera	Camera	Камера
+frmInput.tMenu.NDI / Desktop Capture	NDI / Desktop Capture	NDI / Захват экрана
+frmInput.tMenu.Stream / SRT	Stream / SRT	Стрим / SRT
+frmInput.tMenu.Instant Replay	Instant Replay	Instant Replay
+frmInput.tMenu.Image Sequence / Stinger	Image Sequence / Stinger	Секвенция / Stinger
+frmInput.tMenu.Video Delay	Video Delay	Видеозадержка
+frmInput.tMenu.Image	Image	Изображение
+frmInput.tMenu.Photos	Photos	Фото
+frmInput.tMenu.PowerPoint	PowerPoint	PowerPoint
+frmInput.tMenu.Colour	Colour	Цвет
+frmInput.tMenu.Audio	Audio	Аудио
+frmInput.tMenu.Audio Input	Audio Input	Аудиовход
+frmInput.tMenu.Title	Title	Титры
+frmInput.tMenu.Virtual Set	Virtual Set	Виртуальная студия
+frmInput.tMenu.Web Browser	Web Browser	Веб-браузер
+frmInput.tMenu.Video Call	Video Call	Видеозвонок (vMix Call)
+frmInput.tMenu.Zoom	Zoom	Zoom
+frmInput.tMenu.Telestrator	Telestrator	Telestrator
+frmInputSettings.frmInputSettings	Input Settings	Настройки входа
+frmInputSettings.lblTriggerMix	Mix	Микс (Mix)
+frmInputSettings.cmdDeleteTrigger	Delete	Удалить
+frmInputSettings.cmdEditTrigger	Edit	Редактировать
+frmInputSettings.cmdAddTrigger	Add	Добавить
+frmInputSettings.chkFlatten	Flatten Layers	Объединить слои (Flatten)
+frmInputSettings.lblInfoDeinterlacing	Deinterlacing	Деинтерлейсинг
+frmInputSettings.lblClickAction	Mouse Click Action	Действие по клику мыши
+frmInputSettings.cmdChange	Change	Изменить
+frmInputSettings.lblSource	Blank	Пусто
+frmInputSettings.lblCategory	Category	Категория
+frmInputSettings.cmdAudioSettings	Audio Settings	Настройки звука
+frmInputSettings.cmdCreateVirtualInput	Create Virtual Input	Создать виртуальный вход
+frmInputSettings.chkMirror	Mirror	Отразить зеркально
+frmInputSettings.lblName	Name	Название
+frmInputSettings.chkPlayActive	Automatically Play with Transition	Автовоспроизведение при переходе
+frmInputSettings.lblAspectRatio	Aspect Ratio	Соотношение сторон
+frmInputSettings.chkPausePreview	Automatically Pause after Transition	Автопауза после перехода
+frmInputSettings.chkRestart	Automatically Restart with Transition	Автоперезапуск при переходе
+frmInputSettings.chkDeinterlace	Deinterlace Blend	Деинтерлейсинг (Blend)
+frmInputSettings.chkAutoMixAudio	Automatically mix audio	Автоматически микшировать звук
+frmInputSettings.chkSharpen	Sharpen	Резкость (Sharpen)
+frmInputSettings.lblInfoResolution	Resolution	Разрешение
+frmInputSettings.lblInfoSourceAspectRatio	Source Aspect Ratio	Исходное соотношение сторон
+frmInputSettings.lblInfoFrameRate	Frame Rate	Частота кадров
+frmInputSettings.chkBorder	On/Off	Вкл/Выкл
+frmInputSettings.cmdReset	Reset	Сброс
+frmInputSettings.cmdResetCrop	Reset	Сброс
+frmInputSettings.cmdAdjustBorder	Border	Рамка
+frmInputSettings.cmdAdjustCrop	Crop	Обрезка
+frmInputSettings.cmdAdjustDimensions	Move	Позиция
+frmInputSettings.cmdExportMultiView	Export	Экспорт
+frmInputSettings.cmdImportMultiView	Import	Импорт
+frmInputSettings.cmdRemoveMultiView	Remove	Удалить
+frmInputSettings.cmdAddMultiView	Add	Добавить
+frmInputSettings.chkUseSourceRenderEffects	Use Source Settings	Использовать настройки источника
+frmInputSettings.tabEffectProperties	Properties	Свойства
+frmInputSettings.tabEffectCrop	Crop	Обрезка
+frmInputSettings.lblCropX1	Crop X1:	Обрезка X1:
+frmInputSettings.lblCropY1	Crop Y1:	Обрезка Y1:
+frmInputSettings.lblCropX2	Crop X2:	Обрезка X2:
+frmInputSettings.lblCropY2	Crop Y2:	Обрезка Y2:
+frmInputSettings.cmdEffectFilename	Browse	Обзор…
+frmInputSettings.effectProperty1	Strength	Интенсивность
+frmInputSettings.cmdPositionPaste	Paste	Вставить
+frmInputSettings.cmdPositionCopy	Copy	Копировать
+frmInputSettings.lblRadius	Radius:	Скругление:
+frmInputSettings.lblThickness	Thickness:	Толщина:
+frmInputSettings.lblColour	Colour:	Цвет:
+frmInputSettings.chkEnableBorder	Border	Рамка
+frmInputSettings.cmdResetRotate	Reset	Сброс
+frmInputSettings.cmdResetZoomY	Reset	Сброс
+frmInputSettings.cmdResetZoomX	Reset	Сброс
+frmInputSettings.lblZoomY	Zoom Y:	Масштаб Y:
+frmInputSettings.lblRotateZ	Rotate:	Поворот:
+frmInputSettings.lblZoomX	Zoom X:	Масштаб X:
+frmInputSettings.cmdResetPanY	Reset	Сброс
+frmInputSettings.cmdResetPanX	Reset	Сброс
+frmInputSettings.cmdResetZoom	Reset	Сброс
+frmInputSettings.lblPanY	Pan Y:	Сдвиг Y:
+frmInputSettings.lblPanX	Pan X:	Сдвиг X:
+frmInputSettings.lblZoom	Zoom:	Масштаб:
+frmInputSettings.chkEnableCrop	Cropping	Обрезка (Crop)
+frmInputSettings.lblCropX1	Crop X1:	Обрезка X1:
+frmInputSettings.lblCropY1	Crop Y1:	Обрезка Y1:
+frmInputSettings.lblCropX2	Crop X2:	Обрезка X2:
+frmInputSettings.lblCropY2	Crop Y2:	Обрезка Y2:
+frmInputSettings.cmdResetPosition	Reset All	Сбросить всё
+frmInputSettings.cbSat	Sat	Насыщ.
+frmInputSettings.cbHue	Hue	Оттенок
+frmInputSettings.cmdCCAuto	Basic Auto Correct	Базовая автокоррекция
+frmInputSettings.cmdCCPresets	Presets	Пресеты
+frmInputSettings.cwGain	Gain	Gain
+frmInputSettings.cmdColorWheelsDisplay	Display: Colour Wheels	Вид: Цветовые круги
+frmInputSettings.cwLift	Lift	Lift
+frmInputSettings.cwGamma	Gamma	Gamma
+frmInputSettings.lblPTZProvider	Device Type	Тип устройства
+frmInputSettings.chkPTZInputThumbnail	Always show thumbnail in input preview	Всегда показывать превью-миниатюру входа
+frmInputSettings.lblConnectionName	URL	URL
+frmInputSettings.cmdPTZConnect	Connect	Подключить
+frmInputSettings.chkTally	Tally	Tally
+frmInputSettings.chkFocus	Focus	Фокус
+frmInputSettings.lblZoom	Zoom	Зум
+frmInputSettings.lblPositionSpeed	Position Speed	Скорость позиционирования
+frmInputSettings.lblPTSpeed	Speed	Скорость
+frmInputSettings.lblPTZSupport	PTZ (Pan Tilt Zoom) camera control is available in the 4K and Pro editions of vMix. Visit www.vmix.com for more information,	Управление PTZ-камерами (Pan/Tilt/Zoom) доступно в редакциях vMix 4K и Pro. Подробнее на www.vmix.com.
+frmInputSettings.chkRec601Fix	Rec. 601 to 709	Rec. 601 → 709
+frmInputSettings.lblBlue	Blue	Синий
+frmInputSettings.chkPremultipliedAlpha	Premultiplied Alpha	Предумноженная альфа (Premultiplied)
+frmInputSettings.lblGreen	Green	Зелёный
+frmInputSettings.lblSaturation	Saturation	Насыщенность
+frmInputSettings.lblRed	Red	Красный
+frmInputSettings.lblAlpha	Alpha	Прозрачность (Alpha)
+frmInputSettings.cmdAuto	Auto	Авто
+frmInputSettings.cmdAutoWhiteBalance	Auto White Balance	Автобаланс белого
+frmInputSettings.cmdReset	Reset	Сброс
+frmInputSettings.lblWhiteStretch	White Stretch	Уровень белого (White Stretch)
+frmInputSettings.lblBlackStretch	Black Stretch	Уровень чёрного (Black Stretch)
+frmInputSettings.chkColorCorrectionSource	Use Source Settings	Использовать настройки источника
+frmInputSettings.cmdClose	Close	Закрыть
+frmInputSettings.cmdApply	Apply	Применить
+frmInputSettings.lblFilters	Filters	Фильтры
+frmInputSettings.lblDelayFrames	frames	кадров
+frmInputSettings.lblDelay	Delay	Задержка
+frmInputSettings.cmdProperties	Properties	Свойства
+frmInputSettings.lblOtherTallyInfo	For information on other Tally Light options, see the Tally Lights tab in Settings	Другие параметры Tally-индикации доступны во вкладке «Tally-индикация» в Настройках.
+frmInputSettings.lblOtherTally	Other Tally Lights	Другие Tally-системы
+frmInputSettings.lblArduino	Arduino Tally Lights	Tally-индикация Arduino
+frmInputSettings.lblTallyStatusLabel	Status	Статус
+frmInputSettings.lblComPort	COM Port	COM-порт
+frmInputSettings.lblTallyNumber	Tally Number	Номер Tally
+frmInputSettings.chkColorKey	Colour Key	Цветовой ключ (Colour Key)
+frmInputSettings.Label1	Auto Chroma Key Presets	Автопресеты хромакея
+frmInputSettings.chkAntiAliasing	Anti Aliasing	Сглаживание краёв (Anti-Aliasing)
+frmInputSettings.chkGreenFilter	Chroma Key Filter	Фильтр хромакея
+frmInputSettings.cmdResetTolerance	Reset	Сброс
+frmInputSettings.lblChromaKey	Chroma Key	Хромакей (Chroma Key)
+frmInputSettings.lblRedKey	Red	Красный
+frmInputSettings.lblBlueKey	Blue	Синий
+frmInputSettings.lblGreenKey	Green	Зелёный
+frmInputSettings.lblLumaKey	Luma Key	Люмакей (Luma Key)
+frmInputSettings.lblKeyFill	Key/Fill Input	Вход Key/Fill
+frmInputSettings.cmdCopy	Copy From...	Копировать из…
+frmInputSettings.tMenu.General	General	Основные
+frmInputSettings.tMenu.Colour Adjust	Colour Adjust	Настройка цвета
+frmInputSettings.tMenu.Colour Key	Colour Key	Цветовой ключ
+frmInputSettings.tMenu.Colour Correction	Colour Correction	Цветокоррекция
+frmInputSettings.tMenu.Effects	Effects	Эффекты
+frmInputSettings.tMenu.Position	Position	Позиция
+frmInputSettings.tMenu.Layers	Layers	Слои
+frmInputSettings.tMenu.Triggers	Triggers	Триггеры
+frmInputSettings.tMenu.Tally Lights	Tally Lights	Tally-индикация
+frmInputSettings.tMenu.PTZ	PTZ	PTZ
+frmInputSettings.tMenu.Advanced	Advanced	Дополнительно
+frmOverlay.frmOverlay	Overlay Settings	Настройки оверлеев
+frmOverlay.chkDisplayUnderneath	Display underneath Overlays	Отображать под оверлеями
+frmOverlay.rFrames	Frames	Кадры
+frmOverlay.rMilliseconds	Milliseconds	Миллисекунды
+frmOverlay.rFrames	Frames	Кадры
+frmOverlay.rMilliseconds	Milliseconds	Миллисекунды
+frmOverlay.lblStingerInput	Stinger Input:	Вход Stinger:
+frmOverlay.lblStingerMilliseconds	(0 to disable)	(0 — откл.)
+frmOverlay.lblStingerCut	Stinger Cut Point:	Точка переключения Stinger:
+frmOverlay.lblAlpha	Alpha:	Альфа:
+frmOverlay.cmdCancel	Cancel	Отмена
+frmOverlay.lblMilliseconds2	(0 to disable)	(0 — откл.)
+frmOverlay.lblOverlayDuration	Duration:	Длительность:
+frmOverlay.lblMilliseconds	Milliseconds	Миллисекунды
+frmOverlay.lblDuration	Effect Duration:	Длительность эффекта:
+frmOverlay.lblOverlayEffect	Effect:	Эффект:
+frmOverlay.lblOverlayNumber	Number:	Номер:
+frmOverlay.lblDragTip	To adjust position, drag the red box or hold down shift to resize	Для настройки позиции перетащите красную рамку или удерживайте Shift для изменения размера
+frmOverlay.lblRadius	Radius:	Скругление:
+frmOverlay.lblThickness	Thickness:	Толщина:
+frmOverlay.lblColour	Colour:	Цвет:
+frmOverlay.lblBorder	Border	Рамка
+frmOverlay.cmdResetRotate	Reset	Сброс
+frmOverlay.cmdResetZoomY	Reset	Сброс
+frmOverlay.cmdResetZoomX	Reset	Сброс
+frmOverlay.lblZoomY	Zoom Y:	Масштаб Y:
+frmOverlay.lblRotateZ	Rotate:	Поворот:
+frmOverlay.lblZoomX	Zoom X:	Масштаб X:
+frmOverlay.cmdResetPanY	Reset	Сброс
+frmOverlay.cmdResetPanX	Reset	Сброс
+frmOverlay.cmdResetZoom	Reset	Сброс
+frmOverlay.lblPanY	Pan Y:	Сдвиг Y:
+frmOverlay.lblPanX	Pan X:	Сдвиг X:
+frmOverlay.lblZoom	Zoom:	Масштаб:
+frmOverlay.lblPIPLocation	Picture In Picture Location	Позиция «Картинка в картинке» (PiP)
+frmOverlay.lblOverlayType	Type:	Тип:
+frmPlaylist.frmPlaylist	PlayList	Плейлист
+frmPlaylist.chkManual	Manual Mode	Ручной режим
+frmPlaylist.chkClearOverlay	Clear Overlays	Скрыть оверлеи
+frmPlaylist.cmdPrevious	Previous	Предыдущий
+frmPlaylist.chkBeginSelected	Begin from selected item	Начать с выбранного элемента
+frmPlaylist.cmdNext	Next	Следующий
+frmPlaylist.chkLoop	Loop	Зациклить (Loop)
+frmPlaylist.lblAvailableInputs	Available Inputs	Доступные входы
+frmPlaylist.lblPlayList	Playlist	Плейлист
+frmPlaylist.cmdCreatePlayList	New PlayList	Новый плейлист
+frmPlaylist.cmdDeletePlayList	Delete PlayList	Удалить плейлист
+frmPlaylist.cmdClose	Close	Закрыть
+frmPlaylist.cmdStartStop	Start	Старт
+frmPlayListItem.frmPlayListItem	PlayList	Элемент плейлиста
+frmPlayListItem.lblDisplayType	Display Type:	Тип отображения:
+frmPlayListItem.lblVideo	Video:	Видео:
+frmPlayListItem.lblStartingPosition	Starting Position:	Начальная позиция:
+frmPlayListItem.lblTransitionDuration	Transition Duration (in Milliseconds):	Длительность перехода (в мс):
+frmPlayListItem.lblTransition	Transition:	Переход:
+frmPlayListItem.Cancel_Button	Cancel	Отмена
+frmPlayListItem.lblDuration	Duration:	Длительность:
+frmPlayListSave.frmPlayListSave	Create PlayList	Создать плейлист
+frmPlayListSave.chkCopy	Copy Current PlayList	Копировать текущий плейлист
+frmPlayListSave.lblSavePlaylist	Select a name for the new PlayList. Each PlayList will be added to the open Preset	Введите название для нового плейлиста. Каждый плейлист сохраняется в текущем пресете.
+frmPlayListSave.cmdCancel	Cancel	Отмена
+frmRecordingInfo.frmRecordingInfo	Recording Information	Информация о записи
+frmRecordingInfo.lblSize	Size:	Размер:
+frmRecordingInfo.gBuffer	Buffer	Буфер
+frmRecordingInfo.lblRead	Read:	Чтение:
+frmRecordingInfo.lblWrite	Write:	Запись:
+frmRecordingInfo.gDroppedFrames	Dropped Frames	Пропущенные кадры
+frmRecordingInfo.lblTotalThisSession	Total This Session:	Всего за сеанс:
+frmRecordingInfo.lblHardDiskCpu	Due To Hard Disk/CPU:	Из-за диска / CPU:
+frmRecordingInfo.lblSourceFrameRate	Due To Source Frame Rate:	Из-за частоты кадров источника:
+frmRecordingInfo.lblTotalThisRecording	Total This Recording:	Всего за эту запись:
+frmRecordingInfo.lblAudioDevice	Audio Device:	Аудиоустройство:
+frmRecordingInfo.lblSystem	System:	Система:
+frmRecordingInfo.lblCodec	Codec:	Кодек:
+frmRecordingInfo.lblDuration	Duration:	Длительность:
+frmRecordingInfo.lblFilename	Filename:	Имя файла:
+frmRecordingInfo.cmdClose	Close	Закрыть
+frmRecordingSetup.frmRecordingSetup	Recording Setup	Настройка записи
+frmRecordingSetup.lblVMXQuality	Quality:	Качество:
+frmRecordingSetup.lblKbps	Kbps	Кбит/с
+frmRecordingSetup.lblAudioBitRate	Audio Bit Rate:	Битрейт аудио:
+frmRecordingSetup.lblMinutes	Minutes	минут
+frmRecordingSetup.lblRestart	New File Every:	Новый файл каждые:
+frmRecordingSetup.lblSize	Size:	Разрешение:
+frmRecordingSetup.cmdBrowse	Browse	Обзор…
+frmRecordingSetup.lblFilename	Filename:	Имя файла:
+frmRecordingSetup.lblSystem	Frame Rate:	Частота кадров:
+frmRecordingSetup.lblCodec	Codec:	Кодек:
+frmRecordingSetup.lblMilliseconds	Milliseconds	мс
+frmRecordingSetup.lblAudioDelay	Audio Delay:	Задержка звука:
+frmRecordingSetup.lblAudio	Audio:	Аудио:
+frmRecordingSetup.chkFragmented	Fault Tolerant	Отказоустойчивый (Fault Tolerant)
+frmRecordingSetup.lblMp4Format	Profile:	Профиль:
+frmRecordingSetup.chkHardwareAcceleration	Use Hardware Encoder	Аппаратный кодировщик
+frmRecordingSetup.cmdCancel	Cancel	Отмена
+frmRecordingSetup.lblMbps	Mbps	Мбит/с
+frmRecordingSetup.lblMPEGBitRate	Bit Rate:	Битрейт:
+frmRecordingSetup.lblFileFormat	File Format:	Формат файла:
+frmRecordingSetup.lblMpegFileFormat	TS (Transport Stream) is recommended for Editing.	Для монтажа рекомендуется формат TS (Transport Stream).
+frmRecordingSetup.lblHttpPort	HTTP Port:	HTTP-порт:
+frmRecordingSetup.lblAudioCodec	Audio Codec:	Аудиокодек:
+frmRecordingSetup.lblWMVCodec	Codec:	Кодек:
+frmRecordingSetup.lblQuality	Quality:	Качество:
+frmRecordingSetup.lblFPS	FPS:	FPS:
+frmRecordingSetup.lblBitRate	Bit Rate:	Битрейт:
+frmRecordingSetup.lblFFMPEGABitrate	Audio Quality:	Качество аудио:
+frmRecordingSetup.lblFFMPEGVBitrate	Video Quality:	Качество видео:
+frmRecordingSetup.lblFFMPEGExt	Format:	Формат:
+frmRecordingSetup.lblFFMPEGFormat	Codec:	Кодек:
+frmRecordingSetup.cmdAudioRecording	WAV File Record	Запись WAV-файла
+frmRecordingSetup.tMenu.AVI	AVI	AVI
+frmRecordingSetup.tMenu.MPEG-2	MPEG-2	MPEG-2
+frmRecordingSetup.tMenu.WMV	WMV	WMV
+frmRecordingSetup.tMenu.WMV Streaming	WMV Streaming	WMV-стриминг
+frmRecordingSetup.tMenu.FFMPEG	FFMPEG	FFMPEG
+frmRecordingSetup.tMenu.vMix AVI	vMix AVI	vMix AVI
+frmRecordingSetup.chkEnabled	Enabled	Включено
+frmRegistration.frmRegistration	vMix Registration	Регистрация vMix
+frmRegistration.lnkBasic	Visit https://register.vmix.com/ to register for the FREE Basic Edition	Перейдите на https://register.vmix.com/ для регистрации бесплатной редакции Basic
+frmRegistration.cmdCancel	Cancel	Отмена
+frmRegistration.lblInternetAccess	Internet access required to complete Registration	Для завершения регистрации требуется подключение к Интернету
+frmRegistration.lblRegistration	Registration	Регистрация
+frmRegistration.lblEmailAddressB	Email Address	Адрес электронной почты
+frmRegistration.rTrial	Register for a fully functional 60 Day Trial	Зарегистрировать полнофункциональную 60-дневную пробную версию
+frmRegistration.lnkvMix	Visit http://www.vmix.com/ to purchase a Registration Key	Перейдите на http://www.vmix.com/ для покупки регистрационного ключа
+frmRegistration.lblEmailAddressA	Email Address	Адрес электронной почты
+frmRegistration.lblKey	Key	Ключ
+frmRegistration.rFree	Register for the FREE Basic Edition	Зарегистрировать бесплатную редакцию Basic
+frmRegistration.rKey	I have a Registration Key	У меня есть регистрационный ключ
+frmSettings.frmSettings	Settings	Настройки
+frmSettings.chkNDIThumbnails	Show preview thumbnails when browsing NDI sources	Показывать миниатюры превью при обзоре источников NDI
+frmSettings.chkPerformanceAlerts	Show GPU / CPU alerts	Показывать предупреждения GPU / CPU
+frmSettings.lblDisplayMethod	Display Method:	Метод отображения:
+frmSettings.chkDisableWindowsUpdate	Disable Windows Update when vMix is running	Отключать Центр обновления Windows во время работы vMix
+frmSettings.lblHighPerformanceMode	For graphics cards with 3GB+ memory only	Только для видеокарт с объёмом памяти от 3 ГБ
+frmSettings.chkHighPerformanceMode	High Input Performance Mode	Режим высокой производительности входов
+frmSettings.lblClockAdjustInfo	milliseconds per hour (+ for slow clock, - for fast clock)	мс в час (+ для отстающих часов, − для спешащих)
+frmSettings.lblGraphicsAdapter	Graphics Adapter:	Видеоадаптер:
+frmSettings.lblClockAdjust	Clock Adjustment:	Коррекция синхрочасов:
+frmSettings.chkNDIFeim	NDI Faulty encoder isolation mode	Изоляция сбойных кодировщиков NDI (FEIM)
+frmSettings.chkPerfReadLock	High Output Performance Mode	Режим высокой производительности вывода
+frmSettings.chkGTSurfaceLock	Lock GT Surfaces	Блокировка поверхностей GT (Lock GT Surfaces)
+frmSettings.lblPreviewSkip	Preview Skip:	Пропуск кадров превью:
+frmSettings.chkDirect3D9ExPreview	Enable FlipEx on Previews	Включить FlipEx для окон превью
+frmSettings.chkOptimus	Enable Optimus Graphics compatibility	Включить совместимость с NVIDIA Optimus
+frmSettings.lblApplicationPriority	Application Priority:	Приоритет приложения:
+frmSettings.chkDirect3D9Ex	Enable FlipEx on Fullscreen	Включить FlipEx для полноэкранного вывода
+frmSettings.lblOutputFormat	Output Format:	Формат вывода:
+frmSettings.lblVideoRenderer	Video Renderer:	Видеорендерер:
+frmSettings.chkLockBackBuffer	Synchronize Output with Refresh Rate	Синхронизировать вывод с частотой обновления
+frmSettings.chkYUVFix	Automatically convert 16-235 to 0-255 for YUV inputs	Автоконвертация 16–235 → 0–255 для YUV-входов
+frmSettings.chkMemoryLock	Memory Lock	Блокировка памяти (Memory Lock)
+frmSettings.chkDisableInputEffects	Disable Effects on Input Previews	Отключить эффекты на превью входов
+frmSettings.lblActiveAdapter	In Use: None	Используется: Нет
+frmSettings.lblAdapter	Graphics Adapter:	Видеоадаптер:
+frmSettings.chkCaptureLowLatency	Low Latency Capture	Захват с низкой задержкой
+frmSettings.chkShowAllBusButtons	Always show all Bus buttons in Audio Mixer	Всегда показывать все кнопки шин в аудиомикшере
+frmSettings.lblDefaultAudioBus	Default Bus for New Inputs	Шина по умолчанию для новых входов
+frmSettings.lblDefaultAudioRenderer	Master Output	Основной выход (Master)
+frmSettings.lblHeadphonesAudio	Headphones	Наушники
+frmSettings.cmdMultiView2	MultiView 2	MultiView 2
+frmSettings.cmdMultiView1	MultiView 1	MultiView 1
+frmSettings.cmdMVInputs	Customise Layout	Настроить макет
+frmSettings.lblOutputsDescription	Description	Описание
+frmSettings.lblNDIAdditional	Additional NDI Outputs	Дополнительные выходы NDI
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.lblOutputsOverlay	Overlays	Оверлеи
+frmSettings.lblOutputsSource	Source	Источник
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.lblName	Output	Выход
+frmSettings.cmdNDI	NDI OFF	NDI ВЫКЛ
+frmSettings.cmdMVStandard	Legacy	Классический (Legacy)
+frmSettings.lblMultiViewLayout	MultiView Layout	Макет MultiView
+frmSettings.chkTelestratorHardwareEncoder	Hardware Encoder	Аппаратный кодировщик
+frmSettings.chkTelestrator	Telestrator	Telestrator
+frmSettings.lblTelestratorQuality	Video Quality:	Качество видео:
+frmSettings.lblTelestratorSource	Video Source:	Источник видео:
+frmSettings.chkTCPLanOnly	Restrict access to LAN only	Ограничить доступ только локальной сетью (LAN)
+frmSettings.chkWebLANOnly	Restrict access to LAN only	Ограничить доступ только локальной сетью (LAN)
+frmSettings.lblTCPAPI	TCP API:	TCP API:
+frmSettings.chkTCPAPI	Enabled	Включено
+frmSettings.chkWebSecurity	Enable enhanced security on Web and TCP API	Включить усиленную безопасность Web и TCP API
+frmSettings.chkWebLocalhostAccess	Allow software on this computer access without login.	Разрешить локальным программам на этом ПК доступ без входа.
+frmSettings.lblWebPermit	Allow access to following pages without login:	Разрешить доступ без авторизации к следующим страницам:
+frmSettings.lblWebPassword	Password:	Пароль:
+frmSettings.lblUsername	Username:	Имя пользователя:
+frmSettings.lblWebControllerDescription	TIP: The Web Site Address above can be used to control vMix from any device on the same network including Android, iPad, Surface and Mobile Phones. Simply type it into the browser on that device.	СОВЕТ: Указанный выше веб-адрес позволяет управлять vMix с любого устройства в той же сети — смартфона, планшета, iPad или Surface. Просто откройте его в браузере.
+frmSettings.txtWebServerLink	Not Enabled	Отключено
+frmSettings.chkWebServerEnabled	Enabled	Включено
+frmSettings.lblWebServerAddress	Web Site Address:	Веб-адрес контроллера:
+frmSettings.lblPort	Port:	Порт:
+frmSettings.chkAudioScrollWheelDisabled	Disable Mouse Scroll Wheel on Audio Mixers	Отключить колесо мыши в аудиомикшерах
+frmSettings.chkMetersPreFader	Meters Pre-Fader	Индикаторы до фейдера (Pre-Fader)
+frmSettings.chkSoloPFLMode	PFL	PFL
+frmSettings.lblSoloPFLMode	Default Input Solo Mode:	Режим Solo входа по умолчанию:
+frmSettings.lblAudioDrop	Audio Gap Handling:	Обработка пауз/разрывов аудио:
+frmSettings.chkAudioMixerFollowsCategories	Hide Audio Mixers based on selected Category	Скрывать аудиомикшеры по выбранной категории
+frmSettings.chkNotificationSounds	Enable Notification Sounds (for Video Call messages etc)	Включить звуки уведомлений (сообщения vMix Call и др.)
+frmSettings.cmdTestVoice	Test	Тест
+frmSettings.lblVoiceShortcuts	Voice Shortcuts	Голосовые шорткаты
+frmSettings.chkVoice	Enabled	Включено
+frmSettings.lblVoiceAudio	Audio Source:	Источник звука:
+frmSettings.lblVoiceConfidence	Confidence:	Точность распознавания:
+frmSettings.lblAudioSource	Recording Audio:	Звук для записи:
+frmSettings.lblAudioSourceDescription	The selected Audio Device will be used for Recording, Streaming and External Output	Выбранное аудиоустройство используется для записи, стриминга и внешнего выхода
+frmSettings.lblAudioSourceFormat	Format:	Формат:
+frmSettings.lblMasterBitRate	Master Bit Rate:	Мастер-битрейт:
+frmSettings.lblSamplingRate	Master Sample Rate:	Частота дискретизации (Master):
+frmSettings.lblAudioDelayMilliseconds	milliseconds	мс
+frmSettings.lblDefaultAudioDelay	Default Input Audio Delay:	Задержка аудио входа по умолчанию:
+frmSettings.chkFTBAudio	Fade To Black includes Audio	Затемнение (FTB) заглушает звук
+frmSettings.chkInputAudioMeter	Show Audio Meter next to Inputs	Показывать индикатор уровня звука рядом со входами
+frmSettings.chkAutoAudioMixing	Automatically Mix Audio	Автоматически микшировать звук
+frmSettings.chkMasterAudioMeter	Show Master Audio Meter in Main Window	Показывать мастер-индикатор звука в главном окне
+frmSettings.cmdFind	Find	Найти
+frmSettings.cmdSCJoystick	Joystick	Джойстик
+frmSettings.cmdSCXKeys	Surface	Пульт (Surface)
+frmSettings.cmdSCKB	Keyboard	Клавиатура
+frmSettings.cmdSCMIDI	MIDI	MIDI
+frmSettings.cmdSCAll	All	Все
+frmSettings.cmdCloneShortcut	Clone	Дублировать
+frmSettings.cmdMIDI	MIDI Settings	Настройки MIDI
+frmSettings.cmdTemplates	Templates	Шаблоны
+frmSettings.cmdEditShortcut	Edit	Редактировать
+frmSettings.cmdRemoveShortcut	Remove	Удалить
+frmSettings.cmdAddShortcut	Add	Добавить
+frmSettings.lblProductName	vMix	vMix
+frmSettings.lblNDI	NDI® is a registered trademark of Vizrt NDI AB	NDI® является зарегистрированным товарным знаком Vizrt NDI AB
+frmSettings.lnkLicenses	View Open Source Licenses	Лицензии открытого ПО
+frmSettings.lnkPrivacyPolicy	View Privacy Policy	Политика конфиденциальности
+frmSettings.lnkEULA	View End User Licensing Agreement	Лицензионное соглашение (EULA)
+frmSettings.cmdSendReport	Send Support Report	Отправить отчёт в поддержку
+frmSettings.chkUpdateCheck	Check for updates on startup	Проверять наличие обновлений при запуске
+frmSettings.lblFeatures	Features:	Функции:
+frmSettings.lblCaptureInputs	Capture Inputs:	Входы захвата:
+frmSettings.lblInputs	Inputs:	Входы:
+frmSettings.lblMaximumSize	Maximum Size:	Макс. разрешение:
+frmSettings.lblExpiryDate	Expiry Date:	Срок действия:
+frmSettings.lblVersion	Version:	Версия:
+frmSettings.cmdChangeRegistration	Change Registration Key	Сменить регистрационный ключ
+frmSettings.Label2	Milliseconds	мс
+frmSettings.lblFTBDuration	Fade To Black Duration:	Длительность FTB:
+frmSettings.chkSonyPTZNDI	Enable Sony VISCA over IP with NDI	Включить Sony VISCA over IP через NDI
+frmSettings.chkStartSRTOutput	Start SRT Output	Запускать выход SRT
+frmSettings.chkGlobalDataSources	Save Data Sources in Global Settings	Сохранять источники данных в глобальных настройках
+frmSettings.chkTBarTriggers	Enable Triggers on T-Bar	Включить триггеры на T-Bar
+frmSettings.chkControllerNotifications	Controller Plug And Play Enabled	Поддержка Plug & Play для контроллеров
+frmSettings.chkInputCloseConfirm	Display confirmation for Input Close button	Запрашивать подтверждение при закрытии входа
+frmSettings.chkShowProductionClocks	Production Clocks	Эфирные часы (Production Clocks)
+frmSettings.chkShowFTB	FTB	FTB
+frmSettings.chkShowTBar	T-Bar	T-Bar
+frmSettings.chkShowTransition24	Transitions 2-4	Переходы 2–4
+frmSettings.chkShowQuickPlay	QuickPlay	QuickPlay
+frmSettings.lblTransitionDisplay	Transition Display:	Кнопки переходов:
+frmSettings.chkShowOverlays	Overlay	Оверлей
+frmSettings.chkControlSurfaceEnabled	vMix Control Surface Enabled	Включить vMix Control Surface
+frmSettings.chkMultiInstance	Enable Multiple Instances	Разрешить запуск нескольких копий vMix
+frmSettings.chkRememberWindowPosition	Remember Window Position	Запоминать положение окна
+frmSettings.chkRecordingConfirm	Display confirmation for Record, External, Stream and MultiCorder buttons	Запрашивать подтверждение для Записи, Внешнего выхода, Стрима и MultiCorder
+frmSettings.chkPreviewClick	Activate QuickPlay by clicking Preview Window	Активировать QuickPlay по клику на окно Превью
+frmSettings.lblLanguage	Language:	Язык:
+frmSettings.chkExternal	Start External Output	Запускать внешний выход
+frmSettings.chkPausePreview	Automatically Pause Preview Input after Transition	Автопауза входа в Превью после перехода
+frmSettings.chkMaximised	Start Maximised	Запускать в развёрнутом окне
+frmSettings.chkAdvanced	Start in Advanced mode	Запускать в расширенном режиме
+frmSettings.chkRestartActive	Automatically Restart Output Input with Transition	Автоперезапуск выходного входа при переходе
+frmSettings.chkFullscreen	Start Fullscreen display	Запускать полноэкранный вывод
+frmSettings.chkPlayActive	Automatically Play Output Input with Transition	Автовоспроизведение выходного входа при переходе
+frmSettings.lblMilliseconds	Milliseconds	мс
+frmSettings.lblQuickPlayTransition	QuickPlay Transition:	Переход QuickPlay:
+frmSettings.lblQuickPlayDuration	Duration:	Длительность:
+frmSettings.chkInputNumbers	Show Input Numbers	Показывать номера входов
+frmSettings.lblFullscreen	Fullscreen:	Полноэкранный:
+frmSettings.cmdDisplay2	Fullscreen 2	Полный экран 2
+frmSettings.cmdDisplay1	Fullscreen 1	Полный экран 1
+frmSettings.lblActiveColour	Output Colour:	Цвет Эфира (Output):
+frmSettings.lblPreviewColour	Preview Colour:	Цвет Превью:
+frmSettings.lblOutputSize	Output Size:	Размер выхода:
+frmSettings.lblOutputAspectRatio	Output Aspect Ratio:	Соотношение сторон выхода:
+frmSettings.lblInputSize	Input Size:	Размер входов:
+frmSettings.lblOutputScreen	Display:	Монитор:
+frmSettings.lblTheme	Theme:	Тема:
+frmSettings.lblSystem	Master Frame Rate:	Частота кадров (Master):
+frmSettings.chkOutputMinimise	Minimise	Свернуть
+frmSettings.chkOutputAlwaysOnTop	On Top	Поверх окон
+frmSettings.lblOutputPosition	Position:	Позиция:
+frmSettings.chkOutputHideCursor	Hide Cursor	Скрыть курсор
+frmSettings.cmdFind	Find	Найти
+frmSettings.lblDevicesNotice	No Devices have been enabled yet. Click Enable Devices to set them up.	Устройства ещё не включены. Нажмите «Включить устройства» для их настройки.
+frmSettings.cmdDevices	Enable Devices	Включить устройства
+frmSettings.cmdExport	Export	Экспорт
+frmSettings.cmdImport	Import	Импорт
+frmSettings.cmdRemove	Remove	Удалить
+frmSettings.cmdClone	Clone	Дублировать
+frmSettings.cmdEdit	Edit	Редактировать
+frmSettings.cmdAdd	Add	Добавить
+frmSettings.chkExternalUseDisplaySettings	Use Display Settings	Использовать настройки экрана
+frmSettings.chkExternalUseStreamingSettings	Use Streaming Settings	Использовать настройки стриминга
+frmSettings.cmdAux4	External 4	Внешний 4
+frmSettings.cmdAux3	External 3	Внешний 3
+frmSettings.cmdAux2	External 2	Внешний 2
+frmSettings.cmdAux1	External	Внешний
+frmSettings.cVirtual	vMix Video / Streaming	vMix Video / Стриминг
+frmSettings.cDeckLink	External Renderer	Внешний рендерер
+frmSettings.lblExSystem	Frame Rate:	Частота кадров:
+frmSettings.lblExtAlpha	Alpha Channel:	Альфа-канал:
+frmSettings.lblExtAudioChannels	Audio Channels:	Аудиоканалы:
+frmSettings.lblExPort	Port:	Порт:
+frmSettings.lblExDevice	Device:	Устройство:
+frmSettings.lblExAudioDevice	Audio Device:	Аудиоустройство:
+frmSettings.lblDelayInfo	This sets a delay on the audio input in milliseconds. For example if the audio is earlier than the video by 200ms, type in 200 here	Задаёт задержку аудиовхода в миллисекундах. Например, если звук опережает видео на 200 мс, введите 200.
+frmSettings.lblAudioDelay	Audio Delay:	Задержка звука:
+frmSettings.lblExOutputSize	Output Size:	Размер выхода:
+frmSettings.chkRecordingAlert	Display alert on UI and MultiView when NOT Recording	Показывать предупреждение в интерфейсе и MultiView, если запись НЕ идёт
+frmSettings.lblRecordingAlert	No Recording Alert	Оповещение «Запись выключена»
+frmSettings.chkFTBAlert	Display alert on UI and MultiView when Fade To Black (FTB) enabled	Показывать предупреждение в интерфейсе и MultiView при активном FTB
+frmSettings.lblFTBAlert	Fade To Black Alert	Оповещение «Затемнение (FTB)»
+frmSettings.lblAlertSeconds	seconds.	сек.
+frmSettings.lblAlertDB	dB for	дБ в течение
+frmSettings.chkVolumeAlert	Display alert on UI and MultiView when Volume drops below	Показывать предупреждение в интерфейсе и MultiView, если громкость ниже
+frmSettings.lblVolumeAlert	Volume Alert	Оповещение о громкости
+frmSettings.chkAdvancedSettings	Show Advanced Settings	Показать дополнительные настройки
+frmSettings.cmdCancel	Cancel	Отмена
+frmSettings.chkInterlaced	Interlaced Recording	Чересстрочная запись
+frmSettings.lblDefaultFolder	Default Folder for Recordings	Папка для записей по умолчанию
+frmSettings.lblRecordingFilenameFormat	Filename Format	Формат имени файла
+frmSettings.cmdBrowse	Browse	Обзор…
+frmSettings.chkRecordingSetup	Automatically Setup Recording With Previous Settings	Автоматически применять предыдущие настройки записи
+frmSettings.lblRecordingMemoryBuffer	Recording Memory Buffer	Буфер памяти для записи
+frmSettings.lblBuffer	5 Frames (Between 20 MB and 40 MB for 1080p)	5 кадров (от 20 до 40 МБ для 1080p)
+frmSettings.lblFFMpegFormats	Play the file types below using the FFMPEG decoder (Example: *.mov,*.qt,*.mxf)	Воспроизводить указанные форматы через декодер FFMPEG (пример: *.mov,*.qt,*.mxf)
+frmSettings.lblFFMPEG	FFMPEG:	FFMPEG:
+frmSettings.lblDirectShow	DirectShow:	DirectShow:
+frmSettings.lblCamera	Camera:	Камера:
+frmSettings.lblVideo	Video Playback:	Воспроизведение видео:
+frmSettings.lblDeinterlacing	Preferred Deinterlacing:	Предпочтительный деинтерлейсинг:
+frmSettings.cmdBlockedFilterList	Blocked Filter List	Заблокированные фильтры
+frmSettings.lblDirectShowFilters	Filters:	Фильтры:
+frmSettings.lblMPEG2Video	MPEG 2 Video:	Видео MPEG-2:
+frmSettings.cmd264Properties	Properties	Свойства
+frmSettings.cmdProperties	Properties	Свойства
+frmSettings.lblMPEGAudio	MPEG Audio:	Аудио MPEG:
+frmSettings.lblx264Video	x264 Video:	Видео x264:
+frmSettings.chkDeinterlace	Use vMix Deinterlacing	Использовать деинтерлейсинг vMix
+frmSettings.cmdAudioProperties	Properties	Свойства
+frmSettings.cmdStopAllScripts	Stop All	Остановить все
+frmSettings.cmdStartStopScript	Start	Запустить
+frmSettings.cmdRemoveScript	Remove	Удалить
+frmSettings.cmdEditScript	Edit	Редактировать
+frmSettings.cmdAddScript	Add	Добавить
+frmSettings.chkRadioFarEnabled	Enabled	Включено
+frmSettings.lblRadioFar	Radio-Far Tally Lights	Tally-индикация Radio-Far
+frmSettings.lblTallyLightsLLCDescription	These tallys are automatically enabled when plugged in and are assigned to the Input number	Эти Tally-лампы включаются автоматически при подключении и привязываются к номеру входа
+frmSettings.lblTallyLightsLLC	Tally Lights LLC / metaSETZ	Tally Lights LLC / metaSETZ
+frmSettings.lblWebTallyLightsHelp	Browse to the page below on any WiFi connected device to turn it into an instant Tally Light	Откройте указанную ниже страницу на любом устройстве по Wi-Fi, чтобы превратить его в Tally-индикатор
+frmSettings.lblWebTallyLights	Web Tally Lights	Веб-Tally (Web Tally Lights)
+frmSettings.lblArduino	Arduino Tally Lights	Tally-индикация Arduino
+frmSettings.cmdSwapPreviewActive	Swap Preview Active	Поменять местами Preview и Active
+frmSettings.cmdTallyReset	Reset to Default	Сбросить по умолчанию
+frmSettings.cmdTallyLightsLegacy	Reset to Legacy Mode	Сбросить в режим Legacy
+frmSettings.tMenu.Display	Display	Дисплей
+frmSettings.tMenu.Outputs / NDI / SRT	Outputs / NDI / SRT	Выходы / NDI / SRT
+frmSettings.tMenu.Options	Options	Опции
+frmSettings.tMenu.Performance	Performance	Производительность
+frmSettings.tMenu.Decoders	Decoders	Декодеры
+frmSettings.tMenu.Recording	Recording	Запись
+frmSettings.tMenu.External Output	External Output	Внешний выход
+frmSettings.tMenu.Audio	Audio	Аудио
+frmSettings.tMenu.Audio Outputs	Audio Outputs	Аудиовыходы
+frmSettings.tMenu.Web Controller	Web Controller	Веб-контроллер
+frmSettings.tMenu.Tally Lights	Tally Lights	Tally-индикация
+frmSettings.tMenu.Shortcuts	Shortcuts	Шорткаты
+frmSettings.tMenu.Activators	Activators	Активаторы
+frmSettings.tMenu.Scripting	Scripting	Скрипты
+frmSettings.tMenu.Alerts	Alerts	Оповещения
+frmSettings.tMenu.About	About	О программе
+frmSettings.cmdImport	Import	Импорт
+frmSettings.cmdDefault	Default	По умолчанию
+frmSettings.cmdExport	Export	Экспорт
+frmWizard.frmWizard	vMix Configuration	Конфигурация vMix
+frmWizard.lblConfigureDescription	Select a starting configuration for vMix below. These settings can be customised later by clicking the Settings button.	Выберите стартовую конфигурацию vMix ниже. Все параметры можно изменить позже в окне «Настройки».
+frmLanguage.frmLanguage	vMix Language	Язык vMix
+frmLanguage.lblTranslation	Translations provided by Google Translate	Русская локализация: vMix RU (github.com/Lasckuer/vMix-ru)
+frmLanguage.cboLanguage	English	Английский
+frmTextEditor.frmTextEditor	Title Editor	Редактор титров
+frmTextEditor.tFont	Title Editor	Редактор титров
+frmTextEditor.cmdClocks	Clocks	Часы
+frmTextEditor.cmdBrowse	Browse	Обзор…
+frmTextEditor.lblCountdown	Countdown	Обратный отсчёт
+frmTextEditor.cmdCountdownSettings	Settings	Настройки
+frmTextEditor.cmdExport	Export	Экспорт
+frmTextEditor.cmdImport	Import	Импорт
+frmTextEditor.cmdClear	Clear	Очистить
+frmTextEditor.lblPresets	Presets	Пресеты
+frmTextEditor.tabImages	Images	Изображения
+frmTextEditor.tabColor	Color	Цвет
+frmTextEditor.tabText	Text	Текст
+frmTextEditor.cmdLiveEdit	Live	Эфир (Live)
+frmDuration.frmDuration	Duration	Длительность
+frmDuration.gAnimation	Animation	Анимация
+frmDuration.lblDuration	Duration	Длительность
+frmDuration.cmdCancel	Cancel	Отмена
+frmMultiCorder.frmMultiCorder	MultiCorder	MultiCorder
+frmMultiCorder.chkShowAllInputs	Show unsupported inputs	Показать неподдерживаемые входы
+frmMultiCorder.lblVMXQuality	Quality:	Качество:
+frmMultiCorder.chkPreserveFormat	Record NDI in original MOV format	Записывать NDI в оригинальном формате MOV
+frmMultiCorder.cmdvMix	vMix AVI	vMix AVI
+frmMultiCorder.cmdAudioRecording	WAV File Record	Запись WAV-файла
+frmMultiCorder.chkFragmented	Fault Tolerant	Отказоустойчивый (Fault Tolerant)
+frmMultiCorder.lblAudioBitRate	Audio Bit Rate:	Битрейт аудио:
+frmMultiCorder.chkHardwareEncoder	Use Hardware Encoder	Аппаратный кодировщик
+frmMultiCorder.lblBitRate	Video Bit Rate:	Битрейт видео:
+frmMultiCorder.lblFFMPEGABitrate	Audio Quality:	Качество аудио:
+frmMultiCorder.lblFFMPEGVBitrate	Video Quality:	Качество видео:
+frmMultiCorder.lblFFMPEGExt	Format:	Формат:
+frmMultiCorder.lblFFMPEGFormat	Codec:	Кодек:
+frmMultiCorder.cmdFFMPEG	FFMPEG	FFMPEG
+frmMultiCorder.lblMinutes	Minutes	минут
+frmMultiCorder.lblRestartInterval	New File Every:	Новый файл каждые:
+frmMultiCorder.lblAudioSource	Audio:	Аудио:
+frmMultiCorder.cmdRecStartStop	Start	Старт
+frmMultiCorder.cmdTS	MPEG-2 TS	MPEG-2 TS
+frmMultiCorder.cmdMKV	MKV	MKV
+frmMultiCorder.cmdAVI	AVI	AVI
+frmMultiCorder.lblCodec	Codec:	Кодек:
+frmMultiCorder.cmdBrowse	Change Recording Folder	Изменить папку записи
+frmTallyLight.frmTallyLight	Edit Tally Light	Редактировать Tally-индикатор
+frmTallyLight.lblActivePin	Active Pin:	Пин Active (Эфир):
+frmTallyLight.lblPreviewPin	Preview Pin:	Пин Preview (Превью):
+frmTallyLight.Cancel_Button	Cancel	Отмена
+frmShortcuts.frmShortcuts	Shortcuts	Шорткаты
+frmShortcuts.cmdWebInterface	Web Controller	Веб-контроллер
+frmShortcuts.cmdEdit	Edit	Редактировать
+frmShortCut.frmShortCut	Add Shortcut	Добавить шорткат
+frmShortCut.lblMixes	Mix:	Микс (Mix):
+frmShortCut.chkTelestrator	Show in Telestrator	Показывать в Telestrator
+frmShortCut.lblReplayChannel	Replay Channel:	Канал повтора (Replay):
+frmShortCut.lblMix	Mix:	Микс (Mix):
+frmShortCut.lblVoice	Phrase	Фраза
+frmShortCut.lblStreamDeck	StreamDeck	StreamDeck
+frmShortCut.cmdDisplayBrowse	Browse	Обзор…
+frmShortCut.lblDisplayType	Display:	Отображение:
+frmShortCut.chkPressure	Pressure Enabled	Учитывать силу нажатия
+frmShortCut.lblJSIndex	Index	Индекс
+frmShortCut.lblJSButton	Button	Кнопка
+frmShortCut.chkControllerShow	Show in Web Controller	Показывать в веб-контроллере
+frmShortCut.tabAll	All	Все
+frmShortCut.chkInputNumber	Assign Shortcut to Input Number	Привязать шорткат к номеру входа
+frmShortCut.lblMidiValueType	Type	Тип
+frmShortCut.chkMidiValue	Value	Значение
+frmShortCut.lblMidiNote	Note	Нота
+frmShortCut.lblChannel	Channel	Канал
+frmShortCut.lblMilliseconds	Milliseconds	мс
+frmShortCut.cmdFindKey	Find ...	Найти…
+frmShortCut.lblCustomTitle	Title:	Заголовок:
+frmShortCut.chkLocal	Local Shortcut (This Preset Only)	Локальный шорткат (только для этого пресета)
+frmShortCut.lblValue	Value:	Значение:
+frmShortCut.lblInput	Input:	Вход:
+frmShortCut.lblDescription1	Description1:	Описание 1:
+frmShortCut.lblKey	Key/Control:	Клавиша / Контроллер:
+frmShortCut.lblSelectable	Video:	Видео:
+frmShortCut.lblDuration	Duration:	Длительность:
+frmShortCut.lblFunc	Function:	Функция:
+frmShortCut.lblDescription2	Description2:	Описание 2:
+frmShortCut.cmdRemove	&Remove	&Удалить
+frmShortCut.lblTrigger	Trigger the following keys in addition to this Shortcut:	Дополнительно срабатывать при нажатии следующих клавиш:
+frmShortCut.cmdAdd	&Add	&Добавить
+frmShortCut.cmdCancel	Cancel	Отмена
+frmShortCut.tMenu.General	General	Основные
+frmShortCut.tMenu.Advanced	Advanced	Дополнительно
+frmPowerPoint.frmPowerPoint	PowerPoint	PowerPoint
+frmPowerPoint.chkBlackBorders	Add Black Borders	Добавить чёрные поля
+frmPowerPoint.lblMilliseconds	Milliseconds	мс
+frmPowerPoint.lblTransition	Transition:	Переход:
+frmPowerPoint.lblEffect	Effect:	Эффект:
+frmPowerPoint.lblDuration	Duration:	Длительность:
+frmPowerPoint.lblSeconds	Seconds	сек.
+frmVirtualSet.frmVirtualSet	Virtual Set Zoom Editor	Редактор зума виртуальной студии
+frmVirtualSet.Cancel_Button	Cancel	Отмена
+frmVirtualSet.cmdResetRotate	Reset	Сброс
+frmVirtualSet.cmdResetZoomY	Reset	Сброс
+frmVirtualSet.cmdResetZoomX	Reset	Сброс
+frmVirtualSet.lblZoomY	Zoom Y:	Масштаб Y:
+frmVirtualSet.lblRotateZ	Rotate:	Поворот:
+frmVirtualSet.lblZoomX	Zoom X:	Масштаб X:
+frmVirtualSet.cmdResetPanY	Reset	Сброс
+frmVirtualSet.cmdResetPanX	Reset	Сброс
+frmVirtualSet.cmdResetZoom	Reset	Сброс
+frmVirtualSet.lblPanY	Pan Y:	Сдвиг Y:
+frmVirtualSet.lblPanX	Pan X:	Сдвиг X:
+frmVirtualSet.lblZoom	Zoom:	Масштаб:
+frmCountdown.frmCountdown	Countdown Settings	Настройки обратного отсчёта
+frmCountdown.lblCurrentTime	Current Time	Текущее время
+frmCountdown.chkReverseDisplay	Display (00:00:00) when Stopped	Показывать (00:00:00) при остановке
+frmCountdown.cmdCancel	Cancel	Отмена
+frmCountdown.chkCountdownReverse	Reverse	Обратный ход
+frmCountdown.lblDisplayFormat	Display Format	Формат отображения
+frmCountdown.lblDuration	Duration	Длительность
+frmCountdown.lblStartTime	Stop Time	Время остановки
+frmStreaming.frmStreaming	Streaming Settings	Настройки стриминга
+frmStreaming.lblProvider	Destination	Платформа / Назначение
+frmStreaming.chkUseStream1Quality	Use Stream 1 Quality	Использовать качество потока 1
+frmStreaming.lblStream	Stream Name or Key	Ключ или имя потока
+frmStreaming.lblURL	URL	URL
+frmStreaming.cmdAdvanced	Advanced	Дополнительно
+frmStreaming.chkHWEncoding	Use Hardware Encoder	Аппаратный кодировщик
+frmStreaming.cmdInfo	Sign Up	Регистрация
+frmStreaming.lblChannel	Channel	Канал
+frmStreaming.cmdLogin	Login and Update Channels	Войти и обновить каналы
+frmStreaming.lblPassword	Password	Пароль
+frmStreaming.lblUsername	Username	Имя пользователя
+frmStreaming.lblQuality	Quality	Качество
+frmStreaming.lblStreamingType	Application	Приложение
+frmStreaming.cmdDelete	Delete	Удалить
+frmStreaming.cmdAdd	Add	Добавить
+frmStreaming.lblProfile	Profile	Профиль
+frmStreaming.cmdStartStopAll	Start All	Запустить все
+frmStreaming.cmdLog	View Status	Статус
+frmStreaming.cmdClose	Save and Close	Сохранить и закрыть
+frmStreaming.cmdStartStop	Start	Старт
+frmActivate.frmActivate	vMix Activation	Активация vMix
+frmActivate.lblActivationInformation	Your vMix Registration Key needs to be activated again due to a recent system change or software upgrade. Click Activate below to continue.	Ваш регистрационный ключ vMix требует повторной активации из-за недавнего изменения оборудования или обновления ПО. Нажмите «Активировать» для продолжения.
+frmActivate.cmdExit	Exit	Выход
+frmActivate.cmdActivate	Activate	Активировать
+frmActivate.lblInternetAccess	Internet access required to complete Activation	Для завершения активации требуется подключение к Интернету
+frmActivate.lblRegistration	Activation	Активация
+frmOpenPreset.frmOpenPreset	Open Preset	Открыть пресет
+frmOpenPreset.cmdBundlePathBrowse	Browse	Обзор…
+frmOpenPreset.lblBundlePath	Save Files in Bundle to Folder:	Сохранить файлы пакета в папку:
+frmOpenPreset.lblMessage	One or more files are missing, click Locate File for each item	Один или несколько файлов не найдены — нажмите «Найти файл» для каждого элемента
+frmOpenPreset.cmdLocateFile	Locate File	Найти файл
+frmOpenPreset.cmdUnselectAll	Unselect All	Снять выделение
+frmOpenPreset.cmdCancel	Cancel	Отмена
+frmOpenPreset.cmdAppend	Append	Добавить к текущему
+frmOpenPreset.cmdOpen	Open	Открыть
+frmEditCapture.frmEditCapture	Edit Capture	Редактировать захват
+frmEditCapture.cmdRename	Edit	Редактировать
+frmEditCapture.cmdReset	Reset	Сброс
+frmEditCapture.cmdCancel	Cancel	Отмена
+frmEditScript.frmEditScript	Edit Script	Редактировать скрипт
+frmEditScript.chkLocal	Local Script (This Preset Only)	Локальный скрипт (только для этого пресета)
+frmEditScript.lblName	Name	Название
+frmEditScript.cmdImport	Import	Импорт
+frmEditScript.cmdExport	Export	Экспорт
+frmEditScript.OK_Button	Save	Сохранить
+frmEditScript.Cancel_Button	Close	Закрыть
+frmKeyFinder.frmKeyFinder	Find Control	Поиск контроллера
+frmKeyFinder.lblMidi	Note: If you would like to use a MIDI controller, click here to to enable it first	Примечание: для использования MIDI-контроллера сначала нажмите здесь, чтобы включить его
+frmKeyFinder.cmdCancel	Cancel	Отмена
+frmKeyFinder.lblMessage	Press a button on the keyboard or controller	Нажмите клавишу на клавиатуре или кнопку на контроллере
+frmShortcutTemplates.frmShortcutTemplates	Shortcut Templates	Шаблоны шорткатов
+frmShortcutTemplates.lblDiagramType	Display as	Отображать как
+frmShortcutTemplates.cmdApply	Apply	Применить
+frmShortcutTemplates.cmdClose	Close	Закрыть
+frmShortcutTemplates.cmdSaveGraphic	Save Graphic	Сохранить схему
+frmShortcutTemplates.cmdExport	Export	Экспорт
+frmShortcutTemplates.cmdImport	Import	Импорт
+frmNewPreset.frmNewPreset	New Preset	Новый пресет
+frmNewPreset.lblNew	Create a new blank preset with the following video format	Создать новый пустой пресет со следующим форматом видео
+frmNewPreset.cmdCancel	Cancel	Отмена
+frmCloseConfirm.frmCloseConfirm	vMix	vMix
+frmCloseConfirm.lblCloseMessage	Are you sure you want to close vMix?	Вы уверены, что хотите закрыть vMix?
+frmCloseConfirm.lblMessage	Do you wish to save changes to the current preset?	Сохранить изменения в текущем пресете?
+frmCloseConfirm.cmdOKNoClose	Save	Сохранить
+frmCloseConfirm.cmdDiscardNoClose	Discard changes	Не сохранять
+frmCloseConfirm.cmdClose	Close	Закрыть
+frmCloseConfirm.cmdDiscard	Discard changes and Close	Не сохранять и закрыть
+frmCloseConfirm.cmdCancel	Cancel	Отмена
+frmCloseConfirm.cmdOK	Save and Close	Сохранить и закрыть
+frmPackagePreset.frmPackagePreset	Save Preset Bundle	Сохранить пакет пресета
+frmPackagePreset.lblName	This preset bundle will contain the following files. Check to make sure you have enough disk space before continuing.	Этот пакет пресета будет включать следующие файлы. Перед продолжением убедитесь, что на диске достаточно свободного места.
+frmPackagePreset.cmdCancel	Cancel	Отмена
+frmPackagePreset.cmdSave	Save	Сохранить
+UNDEFINED_ERROR	UNDEFINED_ERROR	Неизвестная ошибка
+RECORDING_NOT_READY	Recording has not been configured	Запись не настроена
+EMPTY_FILENAME	Filename cannot be left blank	Имя файла не может быть пустым
+DIRECT3D_SYSTEM_COPY_NOT_SUPPORTED	Recording is not supported by the installed graphics hardware. {newline}Performance will be adversely affected	Запись не поддерживается установленной видеокартой.{newline}Производительность может существенно снизиться
+DIRECT3D_HARDWARE_NOT_SUPPORTED	Graphics hardware is not supported. {newline}DirectX 9 compatible hardware required.	Графическое оборудование не поддерживается.{newline}Требуется видеокарта с поддержкой DirectX 9.
+DIRECT3D_NOT_INSTALLED	Direct3D Not Found. Please install the latest version of DirectX 9.	Direct3D не найден. Установите последнюю версию DirectX 9.
+DIRECT3D_DEVICE_LOST	The Graphics Driver has reported an error. vMix will now reset to the last known good state.	Графический драйвер сообщил об ошибке. vMix будет сброшен к последнему стабильному состоянию.
+CROSSBAR_NOT_FOUND	Crossbar device could not be found	Устройство коммутации (Crossbar) не найдено
+CAPTURE_NOT_FOUND	Capture device could not be found	Устройство захвата не найдено
+WINDOWS_7_REQUIRED	Windows 7 or higher required.	Требуется Windows 7 или выше.
+WINDOWS_10_REQUIRED	Windows 10 or higher required.	Требуется Windows 10 или выше.
+POWERPOINT_LOAD_SLIDE_ERROR	Could not load Slide, please ensure PowerPoint is closed and try again.	Не удалось загрузить слайд. Убедитесь, что PowerPoint закрыт, и повторите попытку.
+EXTERNAL_RENDERER_NOT_FOUND	External Renderer Not Found	Внешний рендерер не найден
+AUDIO_DEVICE_NOT_FOUND	AUDIO_DEVICE_NOT_FOUND	Аудиоустройство не найдено
+AUDIO_FORMAT_NOT_FOUND	AUDIO_FORMAT_NOT_FOUND	Аудиоформат не найден
+EXPIRED	This Program has Expired, please visit http://www.vmix.com/ for an updated version.	Срок действия этой версии программы истёк. Посетите http://www.vmix.com/ для загрузки обновления.
+WIDTH_NOT_NUMBER	Width must be a number.	Ширина должна быть числом.
+HEIGHT_NOT_NUMBER	Height must be a number.	Высота должна быть числом.
+BITRATE_NOT_NUMBER	BitRate must be a number.	Битрейт должен быть числом.
+FPS_NOT_NUMBER	FPS must be a number.	Частота кадров (FPS) должна быть числом.
+PORT_NOT_NUMBER	Port must be a number.	Порт должен быть числом.
+QUALITY_NOT_NUMBER	Quality must be a number.	Качество должно быть числом.
+WMV_FORMAT_INVALID	WMV Format is not valid.	Недопустимый формат WMV.
+WMV_PORT_IN_USE	Streaming Port is currently in use.	Порт стриминга уже используется.
+DELAY_NOT_NUMBER	Delay must be a number.	Задержка должна быть числом.
+CAPTURE_RESOLUTION_NOT_SUPPORTED	Capture Resolution is not supported by this device.	Выбранное разрешение захвата не поддерживается этим устройством.
+CAPTURE_PIN_NOT_FOUND	Capture Pin could not be found.	Пин захвата (Capture Pin) не найден.
+CAPTURE_CONFIGURE_CROSSBAR	Could not Configure Crossbar.	Не удалось настроить коммутатор (Crossbar).
+CAPTURE_CONNECT_AUDIO	Could not Connect Audio.	Не удалось подключить аудио.
+CAPTURE_ANALOG_FORMAT	Could not set Analog Format.	Не удалось установить аналоговый формат.
+CAPTURE_PIN_FORMAT	CAPTURE_PIN_FORMAT	Неподдерживаемый формат пина захвата.
+RENDER_PIN	Could not Render Output.	Не удалось выполнить рендеринг вывода.
+VMR9_INIT	Could not Configure VMR.	Не удалось настроить VMR.
+TRANSITION_DURATION_NOT_NUMBER	Duration is not a number or is invalid.	Длительность не является числом или указана неверно.
+STINGER_CUT_POINT_NOT_NUMBER	The Stinger Cut Point must be a number in milliseconds.	Точка переключения Stinger должна быть числом в миллисекундах.
+STINGER_CUT_POINT_GREATER_DURATION	The Stinger Cut Point cannot be greater than the Duration.	Точка переключения Stinger не может превышать длительность эффекта.
+ASF_WRITER_NOT_FOUND	ASF Writer could not be found.	Модуль ASF Writer не найден.
+WINDOWS_MEDIA_SERVICE_INTERFACE_NOT_FOUND	Windows Media Service Interface could not be found.	Интерфейс Windows Media Service не найден.
+WINDOWS_MEDIA_PROFILE_MANAGER_NOT_FOUND	Windows Media Profile Manager could not be found.	Модуль Windows Media Profile Manager не найден.
+ASF_WRITER_CONFIG_NOT_FOUND	ASF Writer Configuration not found.	Конфигурация ASF Writer не найдена.
+WINDOWS_MEDIA_PROFILE_SETTINGS_NOT_COMPATIBLE	Windows Media Profile Settings are not compatible.	Параметры профиля Windows Media несовместимы.
+REGISTRATION_EXPIRED	The current Registration Key has expired.	Срок действия текущего регистрационного ключа истёк.
+REGISTRATION_INVALID	The current Registration is invalid.	Текущая регистрация недействительна.
+REGISTRATION_DIFFERENTMACHINE	Hardware has changed. Activate your key at {newline} http://www.vmix.com/activate	Изменилась конфигурация оборудования. Активируйте ключ по адресу:{newline}http://www.vmix.com/activate
+REGISTRATION_CORRUPT	The current Registration is corrupt, please try registering again.	Данные регистрации повреждены. Попробуйте зарегистрировать программу снова.
+REGISTRATION_INVALIDDATE	The System Date is invalid.	Некорректная системная дата.
+REGISTRATION_RENEWFAILED	Unable to renew Registration Key, check your internet connection and try again.	Не удалось продлить регистрационный ключ. Проверьте подключение к Интернету и повторите попытку.
+REGISTRATION_SUBSCRIPTIONEXPIRED	Subscription has expired, please check your account and try again.	Срок действия подписки истёк. Проверьте учётную запись и повторите попытку.
+INPUT_LIMIT_REACHED	The Input Limit in this Edition has been reached. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Достигнут лимит входов для этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+CAPTURE_LIMIT_REACHED	The Capture Input Limit in this Edition has been reached. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Достигнут лимит входов захвата для этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+RESOLUTION_LIMIT_EXCEEDED	The selected resolution is not supported in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Выбранное разрешение не поддерживается в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+AVI_RECORDING_NOT_SUPPORTED	AVI Recording is not supported in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Запись в формате AVI не поддерживается в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+WMV_RECORDING_NOT_SUPPORTED	WMV Recording and Streaming is not supported in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Запись и стриминг WMV не поддерживаются в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+OVERLAY_LIMIT_REACHED	Multiple Overlays are not supported in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Несколько оверлеев не поддерживаются в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+FEATURE_NOT_SUPPORTED	This feature is not available in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Эта функция недоступна в данной редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+MPG_RECORDING_NOT_SUPPORTED	MPEG Recording is not supported in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Запись в формате MPEG не поддерживается в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+MULTICORDER_NOT_SUPPORTED	MultiCorder is not available in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	MultiCorder недоступен в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+INVALID_RECORDING_FILENAME_FORMAT	Invalid Recording Filename Format. Missing one or more required options or contains invalid characters.	Неверный формат имени файла записи. Отсутствуют обязательные параметры или содержатся недопустимые символы.
+MULTICORDER_SELECT_INPUT	Highlight an Input first.	Сначала выберите вход.
+LIST_NOT_AVAILABLE	The List Input is not available in this Edition of vMix.{newline}Upgrade vMix to enable this feature.{newline}http://www.vmix.com/upgrade	Вход «Список» (List) недоступен в этой редакции vMix.{newline}Обновите редакцию vMix для активации этой функции.{newline}http://www.vmix.com/upgrade
+MULTICORDER_NOT_CONFIGURED	MultiCorder has not been configured.	MultiCorder не настроен.
+REPLAY_NOT_SUPPORTED	Instant Replay is not available in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Instant Replay недоступен в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+SCRIPTING_NOT_SUPPORTED	Scripting is not available in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Скрипты недоступны в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+PTZ_NOT_SUPPORTED	PTZ is not available in this Edition of vMix.{newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Управление PTZ недоступно в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+INPUT_TYPE_NOT_SUPPORTED	The selected Input Type is not supported.	Выбранный тип входа не поддерживается.
+INPUT_FORMAT_NOT_SUPPORTED	File Format Not Supported.	Формат файла не поддерживается.
+INPUT_LOAD_ERROR	Error Loading Input.	Ошибка загрузки входа.
+INPUT_NOT_FOUND	Could not find input.	Не удалось найти вход.
+DIRECT3D_SHADERS_NOT_SUPPORTED	vMix requires a Graphics Card that supports Pixel Shader 2.0 or higher.	Для работы vMix требуется видеокарта с поддержкой Pixel Shader 2.0 или выше.
+DEVICE_NOT_READY	Device Not Ready	Устройство не готово
+NET_FRAMEWORK_35_REQUIRED	.NET Framework 3.5 SP1 is required to run this software.	Для запуска этой программы требуется .NET Framework 3.5 SP1.
+CAPTURE_DEVICE_IN_USE	Capture Device is still in use, close any open programs and try again.	Устройство захвата занято другой программой. Закройте открытые приложения и повторите попытку.
+CAPTURE_DEVICE_LOAD_ERROR	Capture Device could not be loaded, please check the device and try again.	Не удалось загрузить устройство захвата. Проверьте подключение устройства и повторите попытку.
+INVALID_HANDLE	Invalid Handle.	Недопустимый дескриптор (Handle).
+INVALID_LENGTH	Invalid Length.	Недопустимая длина.
+VIDEO_SYSTEM_NOT_COMPATIBLE_WITH_FORMAT	The selected Frame Rate is not compatible with this Recording Format.	Выбранная частота кадров несовместима с этим форматом записи.
+CODEC_NOT_SUPPORTED	Codec Not Supported. Try different Output Format under Settings, Performance.	Кодек не поддерживается. Попробуйте выбрать другой формат вывода в разделе «Настройки → Производительность».
+CODEC_NOT_FOUND	A Video Codec has not been configured.	Видеокодек не настроен.
+DV_DOES_NOT_SUPPORT_HD	DV Video Encoder does not support recording to HD. Select another codec or choose the MPEG-2 or MP4 recording options.	Кодировщик DV не поддерживает запись в HD. Выберите другой кодек либо формат записи MPEG-2 или MP4.
+WEB_BROWSER_NOT_FOUND	Web Browser Could Not Be Found.	Веб-браузер не найден.
+DVD_FILES_MISSING	DVD Files Missing.	Отсутствуют файлы DVD.
+RENDERER_NOT_CONNECTED	Video could not be connected. Please make sure an appropriate video codec for this format is installed.	Не удалось подключить видео. Убедитесь, что установлен подходящий видеокодек для этого формата.
+INVALID_RENDERER	Invalid Renderer.	Недопустимый рендерер.
+DVD_NOT_FOUND	DVD Could Not Be Found.	DVD не найден.
+DVD_NAVIGATOR_NOT_FOUND	DVD Navigator Could Not Be Found.	DVD Navigator не найден.
+DESKTOP_CAPTURE_SOURCE_NOT_AVAILABLE	Desktop Capture Source Is No Longer Available.	Источник захвата рабочего стола больше недоступен.
+AAC_AUDIO_FORMAT_NOT_SUPPORTED	The selected Audio Sample Rate and Channels are not supported by this Encoder.	Выбранная частота дискретизации и число каналов аудио не поддерживаются этим кодировщиком.
+PRESET_NOT_FOUND	Preset Not Found.	Пресет не найден.
+PRESET_LOAD_ERROR	Error Loading Preset.	Ошибка загрузки пресета.
+PLAYLIST_LOAD_ERROR	PlayList Could Not Be Loaded.	Не удалось загрузить плейлист.
+PLAYLIST_NOT_FOUND	PlayList could not be found.	Плейлист не найден.
+PLAYLIST_RUNNING	PlayList is currently running, please stop PlayList and try again.	Плейлист сейчас запущен. Остановите плейлист и повторите попытку.
+PLAYLIST_INPUT_NOT_FOUND	PlayList Input Not Found.	Вход плейлиста не найден.
+PLAYLIST_ALREADY_EXISTS	PlayList name already exists.	Плейлист с таким именем уже существует.
+PLAYLIST_EMPTY	PlayList has not been configured.	Плейлист не настроен.
+OUTPUT_POSITION_NOT_NUMERIC	Output Position Values must be Numeric.	Значения позиции вывода должны быть числовыми.
+OUTPUT_POSITION_WIDTH_HEIGHT_ZERO	Output Position Width and Height must be greater than zero.	Ширина и высота позиции вывода должны быть больше нуля.
+INVALID_MEDIA_TYPE	Invalid Media Type.	Недопустимый тип медиа.
+INVALID_RESOLUTION	Invalid Resolution.	Недопустимое разрешение.
+SELECT_CAPTURE_DEVICE	Select Capture Device.	Выберите устройство захвата.
+SELECT_AUDIO_DEVICE	Select Audio Device.	Выберите аудиоустройство.
+QUICKTIME_INIT_ERROR	Error Initialising QuickTime.	Ошибка инициализации QuickTime.
+QUICKTIME_NOT_INSTALLED	QuickTime 7.6 or higher is not installed.	QuickTime 7.6 или выше не установлен.
+QUICKTIME_CONTEXT_ERROR	QuickTime Context Error.	Ошибка контекста QuickTime.
+QUICKTIME_UNDEFINED_ERROR	Undefined QuickTime Error.	Неизвестная ошибка QuickTime.
+FLASH_NOT_INSTALLED	Please install Adobe Flash Player for Internet Explorer to use this feature.	Для использования этой функции установите Adobe Flash Player для Internet Explorer.
+INVALID_PORT	Invalid Port.	Недопустимый порт.
+INVALID_HOSTNAME	Invalid Hostname/IP.	Недопустимое имя хоста или IP-адрес.
+INVALID_LATENCY	Invalid Latency.	Недопустимое значение задержки (Latency).
+INVALID_PASS_PHRASE	Invalid Passphrase, must be between 10 and 79 characters.	Недопустимая ключевая фраза (Passphrase) — длина должна быть от 10 до 79 символов.
+INVALID_KEYFRAME_FREQUENCY	Invalid Key Frame Frequency, must be at least 1 second.	Недопустимая частота ключевых кадров — минимум 1 секунда.
+VC_H264_ENCODER_NOT_FOUND	H264 encoder could not be found on this PC.	Кодировщик H.264 не найден на этом ПК.
+VC_HEVC_ENCODER_NOT_FOUND	HEVC encoder is not installed. This can be installed by searching for HEVC Video Extensions in the Windows 10 Microsoft Store.	Кодировщик HEVC не установлен. Его можно установить через Microsoft Store (HEVC Video Extensions).
+VC_AV1_ENCODER_NOT_FOUND	AV1 encoder is not installed. This encoder requires a NVIDIA 4000 series graphics card or higher.	Кодировщик AV1 не установлен. Для этого кодировщика требуется видеокарта NVIDIA серии 4000 или новее.
+FILE_FORMAT_NOT_RECOGNISED	File Format Not Recognised.	Формат файла не распознан.
+FILE_FORMAT_NEEDS_SOURCE_FILTER	Windows needs an additional component installed to play this file format.	Для воспроизведения этого формата файла требуется дополнительный компонент Windows.
+FILE_FORMAT_NEEDS_HAALI_FILTER	Please install the Haali Media Splitter to play this file format.	Для воспроизведения этого формата файла установите Haali Media Splitter.
+EMPTY_DIRECTORY	Directory Is Empty.	Папка пуста.
+RECORDING_UNEXPECTED_ERROR	Recording has stopped unexpectedly.	Запись неожиданно остановилась.
+RECORDING_START_TIMED_OUT	Recording timed out waiting for first frame.	Превышено время ожидания первого кадра при запуске записи.
+DVPIN_NOT_FOUND	DV Pin could not be found.	Пин DV не найден.
+DVSPLITTERPIN_NOT_FOUND	DV Splitter Pin could not be found.	Пин DV Splitter не найден.
+HDVPIN_NOT_FOUND	HDV Pin could not be found.	Пин HDV не найден.
+DVSPLITTER_NOT_FOUND	DV Splitter could not be found.	DV Splitter не найден.
+MPEG2DEMULTIPLEXER_NOT_FOUND	MPEG-2 Demultiplexer could not be found.	Демультиплексор MPEG-2 не найден.
+POWERPOINT_OPEN_ERROR	Could not open PowerPoint presentation, make sure presentation is in correct format and PowerPoint is installed.	Не удалось открыть презентацию PowerPoint. Убедитесь, что файл в правильном формате и PowerPoint установлен.
+VIDEO_DELAY_MEMORY_LIMIT	A maximum of 1GB of Buffer Memory (32GB under x64) is supported in this version of vMix.	В этой версии vMix поддерживается максимум 1 ГБ буфера памяти (32 ГБ в 64-битной версии).
+VIDEO_DELAY_NOT_ENOUGH_MEMORY	Not enough free memory to support this Buffer size.	Недостаточно свободной памяти для заданного размера буфера.
+VIDEO_DELAY_IN_USE	Only one Video Delay per Source may be used at a time.	Для одного источника можно использовать только одну видеозадержку одновременно.
+VIDEO_DELAY_SOURCE_NOT_FOUND	Video Delay Source Input could not be found.	Исходный вход для видеозадержки не найден.
+MPEG2_ENCODER_NOT_FOUND	Windows 7 or higher required for MPEG-2 support.	Для поддержки MPEG-2 требуется Windows 7 или выше.
+MPEG2_BITRATE_NOT_COMPATIBLE_WITH_SIZE	The selected MPEG2 BitRate is not compatible with this resolution.	Выбранный битрейт MPEG-2 несовместим с этим разрешением.
+MPEG2_ENCODER_NOT_AVAILABLE	The MPEG-2 Encoder requires Windows Media Center to be installed on this version of Windows.	Для кодировщика MPEG-2 в этой версии Windows требуется установленный Windows Media Center.
+SHORTCUT_ALREADY_EXISTS	Shortcut Already Exists.	Такой шорткат уже существует.
+SHORTCUT_INVALID_FORMAT	Shortcut is in Invalid Format.	Неверный формат шортката.
+SHORTCUT_SELECT_FUNCTION	Please select a Function.	Выберите функцию.
+SHORTCUT_TITLE_REQUIRED	Title is required for a Telestrator Shortcut.	Для шортката Telestrator требуется указать заголовок.
+WEB_COULD_NOT_START	Web Controller could not start. The port may already be in use.	Не удалось запустить веб-контроллер. Возможно, порт уже занят.
+WEB_NOT_STARTED	The Web Controller has not been enabled. Please enable in settings and restart vMix.	Веб-контроллер не включён. Включите его в Настройках и перезапустите vMix.
+STOP_RECORDING	Stop Recording, External Output, MultiCorder and Streaming before Opening a Preset.	Остановите Запись, Внешний выход, MultiCorder и Стрим перед открытием пресета.
+NOT_SUPPORTED_UNDER_X64	This feature does not support 64bit.	Эта функция не поддерживается в 64-битной версии.
+COULD_NOT_IMPORT_SETTINGS	Could not import settings. Check the file format is correct.	Не удалось импортировать настройки. Проверьте корректность формата файла.
+COULD_NOT_EXPORT_SETTINGS	Could not export settings.	Не удалось экспортировать настройки.
+WASAPI_RECORDER_NOT_SUPPORTED	Audio Engine requires Windows 7 or higher.	Для работы аудиодвижка (Audio Engine) требуется Windows 7 или выше.
+WASAPI_RECORDER_COULD_NOT_START	Audio Engine could not start. Please ensure a sound device has been installed.	Не удалось запустить аудиодвижок (Audio Engine). Убедитесь, что в системе установлено звуковое устройство.
+WASAPI_REQUIRED	A connected Sound Card is required in this PC to use this Input.	Для использования этого входа на ПК требуется подключённая звуковая карта.
+TALLY_COM_PORT_NOT_AVAILABLE	Tally Lights could not be loaded. COM Port is unavailable.	Не удалось загрузить Tally-индикацию. COM-порт недоступен.
+TALLY_PREVIEW_NOT_NUMBER	Preview Pin is not a number.	Пин Preview должен быть числом.
+TALLY_ACTIVE_NOT_NUMBER	Active Pin is not a number.	Пин Active должен быть числом.
+UI_THREAD	Invalid UI Thread.	Недопустимый поток интерфейса (UI Thread).
+INPUT_KEY_IN_USE	Input Key is already in use.	Ключ входа уже используется.
+TIMED_OUT	Timed Out waiting for a response.	Превышено время ожидания ответа.
+INVALID_PARAMETERS	Invalid Parameters.	Недопустимые параметры.
+CAPTURE_INTERLACED_SOURCE_REQUIRED	Interlaced Frame Rate required for this Deinterlacing method.	Для этого метода деинтерлейсинга требуется чересстрочная частота кадров.
+CAPTURE_VIRTUALGENLOCK_REQUIRED	Virtual GenLock is required for this Deinterlacing method.	Для этого метода деинтерлейсинга требуется Virtual GenLock.
+CAPTURE_VMR_NOT_SUPPORTED	VMR not supported with this Deinterlacing method.	VMR не поддерживается с этим методом деинтерлейсинга.
+CAPTURE_DOUBLE_FRAME_RATE_REQUIRED	Bob Deinterlace requires a System Frame Rate that is double the Interlaced Capture Frame Rate.	Для Bob-деинтерлейсинга требуется системная частота кадров вдвое выше частоты чересстрочного захвата.
+CORRUPT	This program has been modified and will now exit.	Файлы программы были изменены, работа будет завершена.
+CORRUPT_CONFIGURATION	vMix has repaired a corrupt configuration file. Please restart vMix to complete the repair.	vMix восстановил повреждённый файл конфигурации. Перезапустите vMix для завершения восстановления.
+AUDIO_DEVICE_IN_USE_INPUT	The selected Audio Device is already in use by an Input. Select a vMix Audio device instead.	Выбранное аудиоустройство уже используется другим входом. Выберите вместо него устройство vMix Audio.
+AUDIO_DELAY_NOT_SUPPORTED	Audio Delay supports a value between -2000 and 2000 milliseconds.	Задержка звука поддерживает значения от -2000 до 2000 миллисекунд.
+INVALID_IMAGE_FORMAT	Invalid Image Format.	Недопустимый формат изображения.
+VIDEO_DELAY_SOURCE_NOT_READY	Video Source Not Ready.	Источник видео не готов.
+NAME_CANNOT_BE_EMPTY	Name cannot be empty.	Название не может быть пустым.
+RECORDING_NOT_ENOUGH_DISK_SPACE	There is not enough disk space to continue this recording.	Недостаточно свободного места на диске для продолжения записи.
+RECORDING_DIRECTORY_NOT_FOUND	Recording directory could not be found. Please check that it exists and try again.	Папка для записи не найдена. Проверьте, существует ли она, и повторите попытку.
+RECORDING_INVALID_FILENAME	Recording filename is invalid. Please check the filename and try again.	Недопустимое имя файла записи. Проверьте имя файла и повторите попытку.
+RECORDING_VERTICAL_NOT_SUPPORTED	This recording format does not support Vertical or Square video.	Этот формат записи не поддерживает вертикальное или квадратное видео.
+LIST_REQUIRES_ONE_ITEM	List requires at least one item.	Список должен содержать хотя бы один элемент.
+MP4_SIZE_LIMIT	MP4 Recording has a maximum file size of 3.7GB under Windows 7	В Windows 7 максимальный размер записи MP4 ограничен 3,7 ГБ.
+EXTERNAL_RENDERER_IN_USE_OR_NOT_COMPATIBLE	The selected External Renderer Device is in use or does not support the selected format. Please check your External Output settings and try again.	Выбранное устройство внешнего вывода занято или не поддерживает указанный формат. Проверьте настройки внешнего выхода и повторите попытку.
+SELECT_ITEM	Select an item in the list first.	Сначала выберите элемент в списке.
+UYVY_REQUIRED	Output Format must be set to UYVY for this Device.	Для этого устройства необходимо задать формат вывода UYVY.
+OUTPUT_FRAMERATE_MISMATCH	External Output Frame Rate must match vMix Frame Rate.	Частота кадров внешнего выхода должна совпадать с частотой кадров vMix.
+STREAMING_AUDIO_BITRATE_NOT_SUPPORTED	The selected Audio Master Bit Rate is not support (32bit), please change this to 16 bit PCM in vMix Settings under the Audio tab.	Выбранная разрядность мастер-аудио (32 бит) не поддерживается. Измените её на 16 бит PCM в Настройках vMix на вкладке «Аудио».
+FFMPEG_RECORDING_FAILED	FFMPEG Recording failed. Check the log file for more information.	Ошибка записи FFMPEG. Подробности смотрите в файле журнала.
+REPLAY_ALREADY_IN_USE	Instant Replay is already in use. Only one session can be open at a time.	Instant Replay уже используется. Одновременно может быть открыта только одна сессия.
+REPLAY_ERROR_SOURCE_CONFIGURATION	One or more Cameras could not be configured for Instant Replay.	Не удалось настроить одну или несколько камер для Instant Replay.
+REPLAY_MARK_VALUE_INVALID	Mark value must be in seconds between 1 and 30 seconds long.	Длительность метки (Mark) должна составлять от 1 до 30 секунд.
+REPLAY_EVENT_NOT_FOUND	Instant Replay Event could not be found.	Событие Instant Replay не найдено.
+REPLAY_SHORTCUT_VALUE_NOT_NEGATIVE	Replay Shortcut Value cannot be negative.	Значение шортката повтора не может быть отрицательным.
+REPLAY_ONE_CHANNEL	This version of Instant Replay supports one camera only. Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Эта версия Instant Replay поддерживает только одну камеру. Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+REPLAY_SOURCE_ALREADY_IN_USE	Source is already in use.	Источник уже используется.
+REPLAY_MULTICORDER_ERROR	Instant Replay and MultiCorder cannot be used at the same time.	Instant Replay и MultiCorder нельзя использовать одновременно.
+REPLAY_64BIT_REQUIRED	Instant Replay requires the 64bit version of vMix.	Для работы Instant Replay требуется 64-битная версия vMix.
+FEATURE_64BIT_REQUIRED	This feature requires the 64bit (x64) version of vMix.	Для этой функции требуется 64-битная (x64) версия vMix.
+VIDEOCALL_NOT_SUPPORTED	vMix Call is not available in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	vMix Call недоступен в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+VIDEOCALL_SERVER_CONNECT_ERROR	Could not connect to vMix Call server, check your internet connection and try again.	Не удалось подключиться к серверу vMix Call. Проверьте подключение к Интернету и повторите попытку.
+VIDEOCALL_MAXIMUM_CALLS_REACHED	The maximum number of vMix Calls for this Edition has been reached. {newline}Upgrade vMix to enable additional calls.{newline}http://www.vmix.com/upgrade	Достигнут лимит звонков vMix Call для этой редакции.{newline}Обновите редакцию vMix для подключения дополнительных звонков.{newline}http://www.vmix.com/upgrade
+VIDEOCALL_48_SAMPLE_RATE_REQUIRED	vMix Call requires the Audio Master Sample Rate to be 48000, this can be changed in the Audio tab under Settings	Для работы vMix Call требуется частота дискретизации мастер-аудио 48000 Гц. Её можно изменить в Настройках на вкладке «Аудио».
+VIDEOCALL_PASSWORD_NOT_FOUND	vMix Call Password is incorrect.	Неверный пароль vMix Call.
+VIDEOCALL_INVALID_PASSWORD	Password must be at least 8 characters in length.	Пароль должен содержать не менее 8 символов.
+VIDEOCALL_INVALID_NAME	Please enter a Name to identify yourself on this call.	Введите имя для отображения в этом звонке.
+PRODUCTION_CLOCK_ALREADY_ADDED	Production Clocks Input has already been created. Only one can be active at a time.	Вход «Эфирные часы» (Production Clocks) уже создан. Одновременно может быть активен только один.
+AUDIO_BUS_NOT_ENABLED	This Audio Bus needs to be enabled in Settings -> Audio Outputs first.	Эту аудиошину сначала нужно включить в разделе «Настройки → Аудиовыходы».
+RECORDING_AUDIO_CHANNELS_NOT_SUPPORTED	This recording format does not support more than 2 Audio Channels.	Этот формат записи не поддерживает более 2 аудиоканалов.
+AUDIO_CHANNELS_NOT_SUPPORTED_6	This format does not support more than 6 Audio Channels.	Этот формат не поддерживает более 6 аудиоканалов.
+AUDIO_CHANNELS_NOT_SUPPORTED_8_SRT	SRT does not support more than 8 Audio Channels.	SRT не поддерживает более 8 аудиоканалов.
+AUDIO_CHANNELS_NOT_SUPPORTED_TOO_MANY	vMix supports a maximum of 16 Audio Channels per input.	vMix поддерживает максимум 16 аудиоканалов на один вход.
+WINDOWS_ACCESS_DENIED	Windows has blocked access to this device. Check your Windows Privacy Settings to ensure Camera and Microphone access is enabled.	Windows заблокировала доступ к этому устройству. Проверьте параметры конфиденциальности Windows и разрешите доступ к камере и микрофону.
+SELECT_INPUT	Please select an Input.	Выберите вход.
+SELECT_COPY_SOURCE	Please select one or more items to copy.	Выберите один или несколько элементов для копирования.
+MIX_MAXIMUM_REACHED	A maximum of 15 Mix inputs can be added at the same time.	Одновременно можно добавить не более 15 входов Mix.
+OUTPUT_MAXIMUM_REACHED	A maximum of 1 Input of this type can be added at a time.	Одновременно можно добавить не более 1 входа этого типа.
+EXTERNAL_OUTPUT_DEVICE_NOT_FOUND_1	Device not found or selected under Settings - External Output. Please check the settings and try again.	Устройство не найдено или не выбрано в разделе «Настройки → Внешний выход». Проверьте настройки и повторите попытку.
+EXTERNAL_OUTPUT_DEVICE_NOT_FOUND_2	Device not found or selected under Settings - External Output - External 2.{newline}Check the settings or if you are not using External 2, untick the External Renderer checkbox in the External 2 tab.	Устройство не найдено или не выбрано в разделе «Настройки → Внешний выход → Внешний 2».{newline}Проверьте настройки или, если «Внешний 2» не используется, снимите флажок «Внешний рендерер» на вкладке «Внешний 2».
+ZOOM_MEETING_NOT_NUMBER	Zoom Meeting ID is not valid.	Неверный идентификатор конференции Zoom.
+ZOOM_PLUGIN_NOT_INSTALLED	Zoom Plugin For vMix not installed.	Плагин Zoom для vMix не установлен.
+ZOOM_NOT_SUPPORTED	Zoom is not available in this Edition of vMix. {newline}Upgrade vMix to enable more features.{newline}http://www.vmix.com/upgrade	Zoom недоступен в этой редакции vMix.{newline}Обновите редакцию vMix для расширения возможностей.{newline}http://www.vmix.com/upgrade
+ZOOM_MAXIMUM_CALLS_REACHED	The maximum number of Zoom inputs for this Edition has been reached. {newline}Upgrade vMix to enable additional calls.{newline}http://www.vmix.com/upgrade	Достигнут лимит входов Zoom для этой редакции vMix.{newline}Обновите редакцию vMix для добавления новых подключений.{newline}http://www.vmix.com/upgrade
+ZOOM_NAME_NOT_VALID	Please fill in "Your Name" box with a name to use with the meeting.	Заполните поле «Ваше имя» для участия в конференции.
+ZOOM_MEETING_IN_PROGRESS	An existing Zoom meeting is already in progress. Only one meeting is permitted at a time.	Конференция Zoom уже идёт. Одновременно допускается только одна конференция.
+ZOOM_MEETING_NOT_CONFIGURED	The Zoom input must have a previous Zoom meeting configured to use this option.	Для использования этой опции на входе Zoom должна быть ранее настроена конференция.
+TELESTRATOR_ONE_ONLY	Only one Telestrator input can be used at a time.	Одновременно можно использовать только один вход Telestrator.
+TELESTRATOR_NOT_STARTED	Telestrator has not been enabled in Web Controller, enable this first in Settings.	Telestrator не включён в веб-контроллере. Сначала включите его в Настройках.
+TRIGGER_NOT_PERMITTED	OnTransitionIn and OnTransitionOut are not permitted to start transitions as this may cause infinite loops.	Событиям OnTransitionIn и OnTransitionOut запрещено запускать переходы, так как это может вызвать бесконечный цикл.
+CLOCK_NOT_NUMBER	Clock Adjustment is not a valid number.	Коррекция синхрочасов должна быть корректным числом.
+CLOCK_ADJUSTMENT_INVALID	Clock Adjustment cannot be greater than +- 1000	Коррекция синхрочасов не может выходить за пределы ±1000.
+Start	Start	Старт
+Stop	Stop	Стоп
+Basic	Basic	Базовый
+Advanced	Advanced	Расширенный
+Pause Rendering	Pause Rendering	Приостановить рендеринг
+Resume Rendering	Resume Rendering	Возобновить рендеринг
+Translations provided by Google Translate	Translations provided by Google Translate	Русская локализация: vMix RU (github.com/Lasckuer/vMix-ru)
+This action will stop the following, do you wish to continue?	This action will stop the following, do you wish to continue?	Это действие остановит следующие процессы. Продолжить?
+ToolTip.frmmain.cmdAudioMixer	Show or hide audio mixer pane	Показать или скрыть панель аудиомикшера
+ToolTip.frmmain.cmdPause	Pause all currently playing video inputs	Поставить на паузу все воспроизводимые видеовходы
+ToolTip.frmmain.UiFader1	Manual fade using first transition effect. (T-Bar)	Ручной переход с использованием первого эффекта (T-Bar)
+ToolTip.frmmain.cmdFTB	Toggle fade to black on Output	Включить или выключить затемнение эфира (FTB)
+ToolTip.frmmain.cmdRecSetup	Configure Recording	Настроить параметры записи
+ToolTip.frmmain.cmdRecStartStop	Start or stop Recording	Запустить или остановить запись
+ToolTip.frmmain.cmdExternal	Configure External Output source	Настроить источник внешнего выхода
+ToolTip.frmmain.cmdDeckLinkRender	Start or stop External Output	Запустить или остановить внешний выход
+ToolTip.frmmain.cmdDeckLinkInfo	View External Output statistics	Просмотреть статистику внешнего выхода
+ToolTip.frmmain.cmdRecInfo	View Recording statistics	Просмотреть статистику записи
+ToolTip.frmmain.cmdStreamingSetup	Configure Streaming settings	Настроить параметры стриминга
+ToolTip.frmmain.cmdStreaming	Start or stop Streaming	Запустить или остановить стрим
+ToolTip.frmmain.cmdPlayListSetup	Configure a PlayList of Inputs	Настроить плейлист входов
+ToolTip.frmmain.cmdPlaylist	Start or Stop a PlayList of Inputs	Запустить или остановить плейлист входов
+ToolTip.frmmain.cmdMultiCorderSetup	Configure recording of multiple camera inputs	Настроить многоканальную запись камер (MultiCorder)
+ToolTip.frmmain.cmdMultiCorderStartStop	Start or Stop MultiCorder	Запустить или остановить MultiCorder
+ToolTip.frmmain.cmdOverlaySettings	Configure overlay settings	Настроить параметры оверлеев
+ToolTip.frmmain.cmdStatistics	View performance statistics	Просмотреть статистику производительности
+ToolTip.frmmain.cmdShortcuts	View shortcuts	Открыть список шорткатов
+ToolTip.frmmain.cmdPhoto	Take image snapshot of Output	Сделать снимок экрана (скриншот) эфира
+ToolTip.frmmain.cmdLock	Lock or unlock buttons such as Close and Start/Stop Recording	Заблокировать или разблокировать кнопки (закрытие, старт/стоп записи и др.)
+ToolTip.frmmain.cmdInputsAll	Show all Inputs	Показать все входы
+ToolTip.frmmain.cmdInputsGreen	Show Inputs assigned to Green category	Показать входы зелёной категории
+ToolTip.frmmain.cmdInputsRed	Show Inputs assigned to Red category	Показать входы красной категории
+ToolTip.frmmain.cmdInputsPurple	Show Inputs assigned to Purple category	Показать входы фиолетовой категории
+ToolTip.frmmain.cmdInputsOrange	Show Inputs assigned to Orange category	Показать входы оранжевой категории
+ToolTip.frmmain.cmdInputsBlue	Show Inputs assigned to Blue category	Показать входы синей категории
+ToolTip.frmmain.cmdInputsAqua	Show Inputs assigned to Aqua category	Показать входы бирюзовой категории
+ToolTip.frmmain.cmdInputsSearch	Show Inputs with titles matching category text	Показать входы, названия которых совпадают с текстом поиска
+ToolTip.frmmain.cmdScreen	Toggle on or off the Fullscreen Output display	Включить или выключить полноэкранный вывод
+ToolTip.frmmain.cmdQuickPlay	Transition from Preview to Output using the Transition effect configured in Settings	Выполнить переход из Превью в Эфир с эффектом QuickPlay из Настроек
+ToolTip.frmmain.cmdAdvanced	Toggle the display of advanced buttons within the vMix main window	Показать или скрыть расширенные кнопки в главном окне vMix
+ToolTip.frmmain.cmdHelp	Browse Online Help	Открыть онлайн-справку
+ToolTip.frmmain.cmdRestart	Restart the selected Input	Перезапустить выбранный вход с начала
+ToolTip.frmmain.cmdRestartM	Restart the selected Input	Перезапустить выбранный вход с начала
+ToolTip.frmmain.cmdPlayM	Play or Pause the selected Input	Воспроизвести или поставить на паузу выбранный вход
+ToolTip.frmmain.cmdPlay	Play or Pause the selected Input	Воспроизвести или поставить на паузу выбранный вход
+ToolTip.frmmain.cmdAddInput	Add a new Input such as a Video, Camera or Image	Добавить новый вход (видео, камеру, изображение и др.)
+ToolTip.frmmain.Input.cmdSelect	Toggle on or off audio for this Input	Включить или выключить звук этого входа
+ToolTip.frmmain.Output.cmdSelect	Toggle on or off audio for this Output	Включить или выключить звук этого выхода
+ToolTip.frmmain.Input.cmdFollow	Toggle automatic audio mixing for this Input	Включить или выключить автомикширование звука для этого входа
+ToolTip.frmmain.Output.cmdFollow	Show Performance Statistics for Audio Mixer	Показать статистику производительности аудиомикшера
+ToolTip.frmmain.cmdSolo	Solo this Input for monitoring on Headphones	Включить режим Solo для прослушивания входа в наушниках
+ToolTip.frmmain.cmdSettings	Configure audio settings such as Gain and Compression	Настроить параметры звука (усиление, компрессор, EQ и др.)
+ToolTip.frmmain.cmdBusA	Send this Inputs audio to	Отправить звук этого входа на шину
+ToolTip.frmmain.cmdBusB	Send this Inputs audio to	Отправить звук этого входа на шину
+ToolTip.frmmain.cmdBusM	Send this Inputs audio to	Отправить звук этого входа на шину
+ToolTip.frmmain.cmdSendToMaster	Send this Bus Mix to Master	Отправить микс этой шины в Мастер
+ToolTip.frmmain.iClose	Close this Input	Закрыть этот вход
+ToolTip.frmmain.iQuickPlay	Transition this Input directly to Output using the QuickPlay effect	Вывести этот вход напрямую в Эфир с эффектом QuickPlay
+ToolTip.frmmain.iCut	Switch this Input directly to Output	Переключить этот вход напрямую в Эфир (склейкой)
+ToolTip.frmmain.iLoop	Enable looping of this Input when it has finished playing	Включить зацикливание (Loop) по окончании воспроизведения входа
+ToolTip.frmmain.iPlayPause	Play or pause this Input	Воспроизвести или поставить на паузу этот вход
+ToolTip.frmmain.iOverlay1	Turn on or off this Input as an Overlay using the Overlay1 transition effect	Включить или выключить вход в оверлее 1 с эффектом Overlay 1
+ToolTip.frmmain.iOverlay2	Turn on or off this Input as an Overlay using the Overlay2 transition effect	Включить или выключить вход в оверлее 2 с эффектом Overlay 2
+ToolTip.frmmain.iOverlay3	Turn on or off this Input as an Overlay using the Overlay3 transition effect	Включить или выключить вход в оверлее 3 с эффектом Overlay 3
+ToolTip.frmmain.iOverlay4	Turn on or off this Input as an Overlay using the Overlay4 transition effect	Включить или выключить вход в оверлее 4 с эффектом Overlay 4
+ToolTip.frmmain.iAudio	Turn on or off the audio on this Input	Включить или выключить звук этого входа
+ToolTip.frmmain.iPreview	Display a large preview of this Input. Click the preview to close when done	Показать крупное превью этого входа. Нажмите на превью, чтобы закрыть
+ToolTip.frmmain.iConfigure	Configure various Input settings	Открыть настройки этого входа
+ToolTip.frmmain.cmdSaveExisting	Save changes to currently open Preset file	Сохранить изменения в текущем файле пресета
+ToolTip.frmmain.cmdSave	Save to a new Preset file	Сохранить в новый файл пресета
