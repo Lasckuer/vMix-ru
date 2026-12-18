@@ -186,6 +186,21 @@ console.log(`  Accelerators: ${ampCount} preserved`);
 console.log(`  Warnings:     ${warnings.length}`);
 console.log(`  Errors:       ${errors.length}`);
 
+// Also validate install.ps1 is strictly 7-bit ASCII without BOM (required for PS 5.1 `irm | iex`)
+const ps1Path = path.join(rootDir, 'install.ps1');
+if (fs.existsSync(ps1Path)) {
+  const ps1Buf = fs.readFileSync(ps1Path);
+  if (ps1Buf.length >= 3 && ps1Buf[0] === 0xef && ps1Buf[1] === 0xbb && ps1Buf[2] === 0xbf) {
+    errors.push('install.ps1 must NOT contain a UTF-8 BOM (breaks Windows PowerShell 5.1 `irm | iex`).');
+  }
+  for (let i = 0; i < ps1Buf.length; i++) {
+    if (ps1Buf[i] > 0x7f) {
+      errors.push(`install.ps1 contains non-ASCII byte 0x${ps1Buf[i].toString(16)} at offset ${i} (breaks PS 5.1 \`irm | iex\`).`);
+      break;
+    }
+  }
+}
+
 if (warnings.length > 0) {
   console.log('\nWarnings:');
   for (const w of warnings) console.log(`  [WARN] ${w}`);

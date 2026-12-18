@@ -1,8 +1,8 @@
-﻿<#
+<#
 .SYNOPSIS
     Safe, zero-dependency Russian localization installer for vMix 28 (vMix RU).
-    Supports both 1-command online install (with SHA-256 verification from GitHub Releases)
-    and offline local installation, automatic UAC elevation, factory backup, status check, and clean rollback.
+    Supports 1-command online install (with SHA-256 verification from GitHub Releases),
+    offline local install, automatic UAC elevation, factory backup, status check, and clean rollback.
 
 .EXAMPLE
     irm https://github.com/Lasckuer/vMix-ru/releases/latest/download/install.ps1 | iex
@@ -17,7 +17,7 @@
     .\install.ps1 -Uninstall
 
 .EXAMPLE
-    .\install.ps1 -VmixDir "D:\Programs\vMix" -Tag v1.0.0
+    .\install.ps1 -VmixDir "D:\Programs\vMix" -Tag v1.0.1
 #>
 
 [CmdletBinding()]
@@ -40,7 +40,7 @@ $Headers = @{ "User-Agent" = "vMix-ru-installer" }
 function Write-Banner {
     Write-Host ""
     Write-Host "  ======================================================" -ForegroundColor DarkRed
-    Write-Host "   vMix RU — Русская локализация для vMix 28" -ForegroundColor White
+    Write-Host "   vMix RU - Russian Localization for vMix 28" -ForegroundColor White
     Write-Host "   https://github.com/$Repo" -ForegroundColor DarkGray
     Write-Host "  ======================================================" -ForegroundColor DarkRed
     Write-Host ""
@@ -50,12 +50,6 @@ function Write-Info([string]$Msg) { Write-Host "[vMix-ru] $Msg" -ForegroundColor
 function Write-Ok([string]$Msg)   { Write-Host "[vMix-ru] $Msg" -ForegroundColor Green }
 function Write-Warn([string]$Msg) { Write-Host "[vMix-ru] $Msg" -ForegroundColor Yellow }
 function Write-Err([string]$Msg)  { Write-Host "[vMix-ru] $Msg" -ForegroundColor Red }
-
-function Test-IsAdmin {
-    $identity  = [Security.Principal.WindowsIdentity]::GetCurrent()
-    $principal = New-Object Security.Principal.WindowsPrincipal($identity)
-    return $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
-}
 
 function Find-VmixDirectory([string]$ExplicitDir) {
     $candidates = New-Object System.Collections.Generic.List[string]
@@ -110,7 +104,7 @@ function Get-VmixVersion([string]$Dir) {
             } catch {}
         }
     }
-    return "не определена"
+    return "unknown"
 }
 
 function Get-Sha256([string]$FilePath) {
@@ -130,14 +124,14 @@ function Test-DirectoryWritable([string]$DirPath) {
 
 function Invoke-ElevatedAction([string]$ActionCode) {
     $tempScript = Join-Path $env:TEMP ("vmix-ru-elevated-" + [Guid]::NewGuid().ToString("N") + ".ps1")
-    [System.IO.File]::WriteAllText($tempScript, $ActionCode, (New-Object System.Text.UTF8Encoding($true)))
+    [System.IO.File]::WriteAllText($tempScript, $ActionCode, (New-Object System.Text.UTF8Encoding($false)))
     try {
-        Write-Info "Запрашиваем права администратора (UAC) для записи в папку vMix..."
+        Write-Info "Requesting Administrator privileges (UAC) to write to vMix languages folder..."
         $proc = Start-Process -FilePath "powershell.exe" `
             -ArgumentList @("-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$tempScript`"") `
             -Verb RunAs -Wait -PassThru
         if ($proc.ExitCode -ne 0) {
-            throw "Повышенный процесс завершился с кодом $($proc.ExitCode)."
+            throw "Elevated process exited with code $($proc.ExitCode)."
         }
     } finally {
         Remove-Item -LiteralPath $tempScript -Force -ErrorAction SilentlyContinue
@@ -151,27 +145,27 @@ function Show-InstallStatus([string]$Dir) {
     $metaPath = Join-Path $langDir ".vmix-ru.json"
     $vmixVer  = Get-VmixVersion $Dir
 
-    Write-Host "  Папка vMix:        $Dir" -ForegroundColor White
-    Write-Host "  Версия vMix:       $vmixVer" -ForegroundColor White
-    Write-Host "  Файл ru.txt:       $(if (Test-Path -LiteralPath $ruPath) { 'найден' } else { 'отсутствует' })" -ForegroundColor White
-    Write-Host "  Заводской бэкап:   $(if (Test-Path -LiteralPath $bakPath) { 'сохранён (ru.original.bak)' } else { 'нет' })" -ForegroundColor White
+    Write-Host "  vMix directory:    $Dir" -ForegroundColor White
+    Write-Host "  vMix version:      $vmixVer" -ForegroundColor White
+    Write-Host "  ru.txt present:    $(if (Test-Path -LiteralPath $ruPath) { 'yes' } else { 'no' })" -ForegroundColor White
+    Write-Host "  Factory backup:    $(if (Test-Path -LiteralPath $bakPath) { 'saved (ru.original.bak)' } else { 'none' })" -ForegroundColor White
 
     if (Test-Path -LiteralPath $metaPath) {
         try {
             $meta = Get-Content -LiteralPath $metaPath -Raw -Encoding UTF8 | ConvertFrom-Json
             $liveHash = if (Test-Path -LiteralPath $ruPath) { Get-Sha256 $ruPath } else { "" }
             if ($liveHash -eq $meta.installedSha256) {
-                Write-Ok "Статус: vMix RU $($meta.version) установлен и активен (SHA-256 совпадает)."
+                Write-Ok "Status: vMix RU $($meta.version) is installed and verified (SHA-256 match)."
             } else {
-                Write-Warn "Статус: файл ru.txt был изменён (возможно, после обновления vMix). Запустите установщик повторно."
+                Write-Warn "Status: ru.txt was modified (e.g. after a vMix update). Re-run installer to re-apply."
             }
-            Write-Host "  Установлен:        $($meta.installedAt)" -ForegroundColor DarkGray
+            Write-Host "  Installed at:      $($meta.installedAt)" -ForegroundColor DarkGray
             Write-Host "  SHA-256 ru.txt:    $liveHash" -ForegroundColor DarkGray
         } catch {
-            Write-Warn "Не удалось прочитать метаданные .vmix-ru.json."
+            Write-Warn "Could not read .vmix-ru.json metadata."
         }
     } else {
-        Write-Warn "Статус: vMix RU ещё не установлен (используется стандартный файл vMix)."
+        Write-Warn "Status: vMix RU is not installed yet (stock vMix language file active)."
     }
     Write-Host ""
 }
@@ -215,7 +209,7 @@ Copy-Item -LiteralPath '$escapedSrc' -Destination `$ruPath -Force
     }
 
     if ((Test-Path -LiteralPath $ruPath) -and (-not (Test-Path -LiteralPath $bakPath))) {
-        Write-Info "Сохраняем заводской бэкап оригинала → ru.original.bak"
+        Write-Info "Saving factory backup -> ru.original.bak"
         Copy-Item -LiteralPath $ruPath -Destination $bakPath -Force
     }
 
@@ -240,7 +234,7 @@ function Restore-Original([string]$Dir) {
     $metaPath = Join-Path $langDir ".vmix-ru.json"
 
     if (-not (Test-Path -LiteralPath $bakPath)) {
-        Write-Warn "Заводской бэкап ru.original.bak не найден в $langDir. Откатывать нечего."
+        Write-Warn "Factory backup ru.original.bak not found in $langDir. Nothing to restore."
         return
     }
 
@@ -263,7 +257,7 @@ Remove-Item -LiteralPath `$metaPath -Force -ErrorAction SilentlyContinue
         Remove-Item -LiteralPath $metaPath -Force -ErrorAction SilentlyContinue
     }
 
-    Write-Ok "Оригинальный файл ru.txt успешно восстановлен из бэкапа!"
+    Write-Ok "Original vMix ru.txt restored from backup!"
 }
 
 # ======================== MAIN ========================
@@ -272,13 +266,13 @@ Write-Banner
 
 $DetectedDir = Find-VmixDirectory $VmixDir
 if (-not $DetectedDir) {
-    Write-Err "Не удалось автоматически найти установленный vMix."
-    Write-Host "  Укажите путь вручную: .\install.ps1 -VmixDir `"D:\Путь\к\vMix`"" -ForegroundColor Yellow
+    Write-Err "Could not locate vMix installation automatically."
+    Write-Host "  Specify path manually: .\install.ps1 -VmixDir `"D:\Path\to\vMix`"" -ForegroundColor Yellow
     exit 1
 }
 
 $VmixVer = Get-VmixVersion $DetectedDir
-Write-Info "Найден vMix: $DetectedDir (версия: $VmixVer)"
+Write-Info "Found vMix: $DetectedDir (version: $VmixVer)"
 
 if ($Status) {
     Show-InstallStatus $DetectedDir
@@ -289,7 +283,7 @@ if ($Uninstall) {
     Restore-Original $DetectedDir
     $running = Get-Process -Name "vMix64", "vMix" -ErrorAction SilentlyContinue
     if ($running) {
-        Write-Warn "vMix сейчас запущен — перезапустите программу, чтобы вернуть стандартный перевод."
+        Write-Warn "vMix is currently running - restart vMix to apply the restored file."
     }
     exit 0
 }
@@ -315,15 +309,15 @@ try {
         $VersionLabel = if ($ApplyVersion) { $ApplyVersion } else { "local" }
     } elseif ($Local -or ($LocalCandidate -and $Tag -eq "latest")) {
         if (-not $LocalCandidate) {
-            throw "Локальный файл languages\ru.txt не найден рядом со скриптом."
+            throw "Local file languages\ru.txt not found next to install.ps1."
         }
-        Write-Info "Используем локальный файл локализации: $LocalCandidate"
+        Write-Info "Using local localization file: $LocalCandidate"
         $SourceRuFile = $LocalCandidate
         $VersionLabel = "local"
     } else {
         # Remote immutable GitHub Release + SHA256SUMS.txt verification
         if ($Tag -eq "latest" -or [string]::IsNullOrWhiteSpace($Tag)) {
-            Write-Info "Получаем последний релиз $Repo..."
+            Write-Info "Resolving latest release for $Repo..."
             $releaseMeta = Invoke-RestMethod -Uri "https://api.github.com/repos/$Repo/releases/latest" -Headers $Headers
             $ReleaseTag = [string]$releaseMeta.tag_name
         } else {
@@ -331,15 +325,15 @@ try {
         }
 
         if ($ReleaseTag -notmatch '^v\d+\.\d+\.\d+([.-][0-9A-Za-z.-]+)?$') {
-            throw "Некорректный формат тега релиза: '$ReleaseTag'"
+            throw "Invalid release tag format: '$ReleaseTag'"
         }
 
-        Write-Info "Выбран релиз: $ReleaseTag"
+        Write-Info "Selected release: $ReleaseTag"
         $ReleaseBase = "https://github.com/$Repo/releases/download/$ReleaseTag"
         $SumsPath    = Join-Path $StageDir "SHA256SUMS.txt"
         $RuStagePath = Join-Path $StageDir "ru.txt"
 
-        Write-Info "Скачиваем ru.txt и SHA256SUMS.txt..."
+        Write-Info "Downloading ru.txt and SHA256SUMS.txt..."
         Invoke-WebRequest -Uri "$ReleaseBase/SHA256SUMS.txt" -OutFile $SumsPath -Headers $Headers -UseBasicParsing
         Invoke-WebRequest -Uri "$ReleaseBase/ru.txt" -OutFile $RuStagePath -Headers $Headers -UseBasicParsing
 
@@ -353,40 +347,40 @@ try {
             }
         }
         if (-not $ExpectedHashes.ContainsKey("ru.txt")) {
-            throw "В SHA256SUMS.txt отсутствует контрольная сумма для ru.txt — установка прервана."
+            throw "Missing checksum for ru.txt in SHA256SUMS.txt - installation aborted."
         }
 
         $actualHash = Get-Sha256 $RuStagePath
         $expectedHash = $ExpectedHashes["ru.txt"]
         if ($actualHash -ne $expectedHash) {
-            throw "Ошибка SHA-256 для ru.txt! Ожидалось: $expectedHash, получено: $actualHash"
+            throw "SHA-256 MISMATCH for ru.txt! Expected: $expectedHash, actual: $actualHash"
         }
-        Write-Ok "Контрольная сумма SHA-256 подтверждена: $actualHash"
+        Write-Ok "SHA-256 OK: $actualHash"
 
         $SourceRuFile = $RuStagePath
         $VersionLabel = $ReleaseTag
     }
 
-    # Quick sanity check before writing (UTF-8 BOM + tabs)
+    # Quick sanity check before writing (UTF-8 BOM + size)
     $bytes = [System.IO.File]::ReadAllBytes($SourceRuFile)
     if ($bytes.Length -lt 50000 -or $bytes[0] -ne 0xEF -or $bytes[1] -ne 0xBB -or $bytes[2] -ne 0xBF) {
-        throw "Проверка целостности ru.txt не пройдена (ожидается UTF-8 с BOM)."
+        throw "Integrity check failed for ru.txt (expected UTF-8 with BOM)."
     }
 
-    Write-Info "Устанавливаем русскую локализацию в $DetectedDir\languages\ru.txt..."
+    Write-Info "Installing localization to $DetectedDir\languages\ru.txt..."
     Apply-Localization -Dir $DetectedDir -SourceRuFile $SourceRuFile -VersionLabel $VersionLabel
 
-    Write-Ok "Готово! Локализация vMix RU ($VersionLabel) успешно установлена."
+    Write-Ok "vMix RU ($VersionLabel) installed successfully!"
     Write-Host ""
-    Write-Host "  Дальнейшие шаги:" -ForegroundColor White
-    Write-Host "    1. Перезапустите vMix (если программа сейчас открыта)." -ForegroundColor Gray
-    Write-Host "    2. Убедитесь, что выбран русский язык: Настройки (Settings) -> Опции (Options) -> Язык -> Russian." -ForegroundColor Gray
-    Write-Host "    3. Для отката к заводскому переводу: .\install.ps1 -Uninstall" -ForegroundColor DarkGray
+    Write-Host "  Next steps:" -ForegroundColor White
+    Write-Host "    1. Restart vMix (if it is currently open)." -ForegroundColor Gray
+    Write-Host "    2. Ensure Russian is selected: Settings -> Options -> Language -> Russian." -ForegroundColor Gray
+    Write-Host "    3. To restore stock vMix ru.txt: .\install.ps1 -Uninstall" -ForegroundColor DarkGray
     Write-Host ""
 
     $running = Get-Process -Name "vMix64", "vMix" -ErrorAction SilentlyContinue
     if ($running) {
-        Write-Warn "Обнаружен запущенный процесс vMix — перезапустите его для применения нового перевода."
+        Write-Warn "vMix is currently running - restart it to apply the new translation."
     }
 } finally {
     if (Test-Path -LiteralPath $StageDir) {

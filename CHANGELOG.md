@@ -2,6 +2,12 @@
 
 Все значимые изменения проекта **vMix RU** фиксируются в этом файле.
 
+## [1.0.1] — 2026-12-18
+
+### Исправления
+- **`install.ps1`:** убран UTF-8 BOM и не-ASCII символы — теперь однострочная установка `irm https://github.com/Lasckuer/vMix-ru/releases/latest/download/install.ps1 | iex` работает без ошибок парсера в Windows PowerShell 5.1 и PowerShell 7+.
+- **`scripts/validate.mjs`:** добавлена автоматическая проверка, что `install.ps1` не содержит BOM и не-ASCII байтов (гейт в CI).
+
 ## [1.0.0] — 2026-12-18
 
 ### Что сделано
